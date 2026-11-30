@@ -81,22 +81,53 @@ const nextConfig = {
       },
       {
         source: "/burtonsville-md-to-washington-dca-airport-limo-black-car-service",
-        destination: "/",
+        destination: "/airport-car-service",
         statusCode: 301,
       },
       {
         source: "/great-falls-va-to-washington-dca-airport-limo-black-car-service",
-        destination: "/",
+        destination: "/airport-car-service",
         statusCode: 301,
       },
       {
         source: "/purcellville-va-to-washington-dca-airport-limo-black-car-service",
-        destination: "/",
+        destination: "/airport-car-service",
         statusCode: 301,
       },
       {
         source: "/gainesville-va-to-washington-dca-airport-limo-black-car-service",
-        destination: "/",
+        destination: "/airport-car-service",
+        statusCode: 301,
+      },
+      {
+        source: "/dulles-airport-limo-service",
+        destination: "/airport-car-service",
+        statusCode: 301,
+      },
+      {
+        source: "/iad-car-service",
+        destination: "/airport-car-service",
+        statusCode: 301,
+      },
+      {
+        source: "/dca-airport-car-service",
+        destination: "/airport-car-service",
+        statusCode: 301,
+      },
+      {
+        source: "/bwi-car-service",
+        destination: "/airport-car-service",
+        statusCode: 301,
+      },
+      {
+        source: "/signature-aviation-iad-limo-service",
+        destination: "/airport-car-service",
+        statusCode: 301,
+      },
+      {
+        source:
+          "/:path((?!airport-car-service(?:/|$)|api(?:/|$)|_next(?:/|$))(?!.*\\.).*airport.*)",
+        destination: "/airport-car-service",
         statusCode: 301,
       },
     ];
