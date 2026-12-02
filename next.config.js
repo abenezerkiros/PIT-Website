@@ -18,6 +18,11 @@ const nextConfig = {
         permanent: true,
       },
       {
+        source: "/contact-us",
+        destination: " /contact",
+        permanent: true,
+      },
+      {
         source: "/car-service-washington-dc",
         destination: "/",
         statusCode: 301,

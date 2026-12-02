@@ -47,7 +47,7 @@ function ContactLink({
 }) {
   return (
     <a
-      href="/#contact"
+      href="#contact"
       className="group relative isolate inline-flex min-h-[50px] max-w-full items-center justify-center gap-5 overflow-hidden border border-[#a59067] bg-[#806b43] px-6 py-4 text-left text-[11px] font-semibold uppercase leading-5 tracking-[0.1em] text-white transition-colors hover:bg-[#a38d65] hover:text-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#d5bc89] motion-reduce:transition-none"
     >
       <span
@@ -158,7 +158,7 @@ export default function HotelMobility() {
         <div className="relative h-[280px] w-full md:h-[440px]">
           <Image
             src={images.arrival}
-            alt="Premier chauffeur service at a distinguished property"
+            alt="A man in a navy suit beside a black Mercedes S-Class outside an arched stone hotel"
             fill
             priority
             sizes="100vw"
@@ -401,7 +401,7 @@ export default function HotelMobility() {
         >
           <Image
             src={images.closing}
-            alt=""
+            alt="A hotel doorman greeting a guest with a suitcase at the entrance"
             fill
             sizes="100vw"
             className="object-cover"

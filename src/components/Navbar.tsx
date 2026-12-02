@@ -7,7 +7,7 @@ const navLinks = [
   { label: "Services", href: "/#services" },
   { label: "Fleet", href: "/#fleet" },
   { label: "Partners", href: "/#partners" },
-  { label: "Contact", href: "/#contact" },
+  { label: "Contact", href: "/contact" },
 ];
 
 const serviceLinks = [

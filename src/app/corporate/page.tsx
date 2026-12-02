@@ -4,10 +4,10 @@ import Footer from "@/components/Footer";
 import CorporateMobility from "@/components/corporate/CorporateMobility";
 import { ServiceStructuredData } from "@/components/StructuredData";
 const title =
-  "Corporate Mobility & Roadshows | Premier International Transportation";
+  "Corporate Car Service & Roadshows in DC | Premier";
 
 const description =
-  "Composed mobility for companies on the move. Corporate roadshows, conferences, and events, carefully coordinated from the first itinerary to the final invoice.";
+  "Corporate chauffeur and car service in Washington DC for roadshows and conferences, planned around your budget, with an itemized invoice.";
 
 const url = "https://www.pitdrives.com/corporate";
 const image = "https://www.pitdrives.com/hero.png";

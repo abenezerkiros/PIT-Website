@@ -5,10 +5,10 @@ import DiplomaticMobility from "@/components/diplomatic/DiplomaticMobility";
 import { ServiceStructuredData } from "@/components/StructuredData";
 
 const title =
-  "Diplomatic Mobility | Premier International Transportation";
+  "Embassy & Diplomatic Car Service in DC | Premier";
 
 const description =
-  "Discreet mobility for those who represent nations. Chauffeur briefings, coordinated delegation transport, and attentive care throughout every movement.";
+  "Embassy and diplomatic car service in Washington DC, with chauffeurs briefed on your protocol and one plan for the whole delegation.";
 
 const url = "https://www.pitdrives.com/diplomatic";
 const image = "https://www.pitdrives.com/hero.png";

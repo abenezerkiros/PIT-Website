@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import Image from "next/image";
 import { motion, useReducedMotion } from "framer-motion";
-
+import DiplomaticInquiry from "@/components/inquiries/DiplomaticInquiry";
 // Existing public-site assets. Swap these for approved diplomatic-service photography when ready.
 const images = {
   arrival: "/Diplomat-Hero.jpg",
@@ -46,7 +46,7 @@ function ContactLink({
 }) {
   return (
     <a
-      href="/#contact"
+      href="#contact"
       className="group relative isolate inline-flex min-h-[50px] max-w-full items-center justify-center gap-5 overflow-hidden border border-[#a59067] bg-[#806b43] px-6 py-4 text-left text-[11px] font-semibold uppercase leading-5 tracking-[0.1em] text-white transition-colors hover:bg-[#a38d65] hover:text-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#d5bc89] motion-reduce:transition-none"
     >
       <span
@@ -126,7 +126,7 @@ function FixedPhoto({ children, src }: { children: ReactNode; src: string }) {
       >
         <Image
           src={src}
-          alt=""
+          alt="A chauffeur's white-gloved hand helping a passenger out of a car"
           fill
           sizes="100vw"
           className="object-cover object-center"
@@ -152,7 +152,7 @@ export default function DiplomaticMobility() {
         <div aria-hidden="true" className="absolute inset-0 -z-10">
           <Image
             src={images.arrival}
-            alt=""
+            alt="Two men in dark suits and sunglasses at the open door of a silver car"
             fill
             priority
             sizes="100vw"
@@ -242,7 +242,7 @@ export default function DiplomaticMobility() {
           >
             <Image
               src={images.welcome}
-              alt=""
+              alt="Three men in suits standing around a black sedan outside a glass building"
               fill
               sizes="(min-width: 1024px) 50vw, 100vw"
               className="object-cover object-center"
@@ -371,7 +371,7 @@ export default function DiplomaticMobility() {
           >
             <Image
               src={images.journey}
-              alt=""
+              alt="A chauffeur in white gloves offering his hand to a woman stepping out of a black car"
               fill
               sizes="(min-width: 1024px) 50vw, 100vw"
               className="object-cover object-center"
@@ -408,7 +408,7 @@ export default function DiplomaticMobility() {
           </Reveal>
         </div>
       </section>
-
+      <DiplomaticInquiry />
       <section aria-labelledby="diplomatic-care-heading">
         <FixedPhoto src={images.closing}>
           <div className={`${container} py-20 md:py-28`}>

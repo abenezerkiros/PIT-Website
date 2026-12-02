@@ -5,10 +5,10 @@ import ExecutiveMobility from "@/components/executive/ExecutiveMobility";
 import { ServiceStructuredData } from "@/components/StructuredData";
 
 const title =
-  "Executive Mobility | Premier International Transportation";
+  "Executive Car Service in Washington DC | Premier";
 
 const description =
-  "Executive mobility for today’s global leaders. Meticulous preparation, fully vetted chauffeurs, and coordinated movements that support your protection detail.";
+  "Executive car service in Washington DC with fully vetted chauffeurs and every movement planned ahead with your team or protection detail.";
 
 const url = "https://www.pitdrives.com/executives";
 const image = "https://www.pitdrives.com/hero.png";

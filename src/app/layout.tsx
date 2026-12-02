@@ -35,9 +35,9 @@ const fraunces = Fraunces({
 });
 
 export const metadata: Metadata = {
-  title: "Luxury Chauffeur Services | District of Columbia",
+  title: "Chauffeur & Car Service in Washington DC | Premier",
   description:
-    "World class chauffeured transportation for the world's most important journeys.",
+    "Chauffeur and car service in Washington DC for executives, embassies, hotels and events. Your global mobility partner, 24 hours a day.",
   verification: {
     google: "0BymdbqSeGKrj8pnYAuxMcXnZnNIEh-8UeO55GZZh2c",
   },

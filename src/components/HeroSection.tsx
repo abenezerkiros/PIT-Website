@@ -42,7 +42,7 @@ export default function HeroSection() {
         >
           <Image
             src="/hero.png"
-            alt=""
+            alt="A man in a navy suit beside a black Mercedes S-Class outside an arched stone hotel"
             fill
             priority
             sizes="100vw"

@@ -4,14 +4,38 @@ import Image from "next/image";
 import { motion, useReducedMotion } from "framer-motion";
 
 const partners = [
-  { src: "/Partnerlogo1.jpeg", name: "Partner institution 1" },
-  { src: "/Partnerlogo2.png", name: "Partner institution 2" },
-  { src: "/Partnerlogo3.png", name: "Partner institution 3" },
-  { src: "/Partnerlogo4.png", name: "Partner institution 4" },
-  { src: "/Partnerlogo5.png", name: "Partner institution 5" },
-  { src: "/Partnerlogo6.png", name: "Partner institution 6" },
-  { src: "/Partnerlogo7.png", name: "Partner institution 7" },
-  { src: "/Partnerlogo8.png", name: "Partner institution 8" },
+  {
+    src: "/Partnerlogo1.jpeg",
+    name: "The Jefferson, Washington DC logo",
+  },
+  {
+    src: "/Partnerlogo2.png",
+    name: "Motion Picture Association of America logo",
+  },
+  {
+    src: "/Partnerlogo3.png",
+    name: "Bio logo",
+  },
+  {
+    src: "/Partnerlogo4.png",
+    name: "Thurgood Marshall College Fund logo",
+  },
+  {
+    src: "/Partnerlogo5.png",
+    name: "NAACP logo",
+  },
+  {
+    src: "/Partnerlogo6.png",
+    name: "QC monogram logo",
+  },
+  {
+    src: "/Partnerlogo7.png",
+    name: "Caterpillar logo",
+  },
+  {
+    src: "/Partnerlogo8.png",
+    name: "Hartbeat logo",
+  },
 ];
 
 const ease = [0.22, 1, 0.36, 1] as const;

@@ -6,7 +6,7 @@ import Footer from "@/components/Footer";
 
 const SITE = "https://www.pitdrives.com";
 const PATH = "/dc-events/kennedy-center-honors";
-const CONTACT = "/#contact";
+const CONTACT = "/contact";
 const BOOKING = "https://book.mylimobiz.com/v4/pittransportation";
 const PHONE = "tel:+18884129150";
 const DIRECTIONS = "https://www.capitalonearena.com/plan-your-visit/directions-parking";
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     url: `${SITE}${PATH}`,
     title,
     description,
-    images: [{ url: `${SITE}${photos.hero}`, alt: "Premier chauffeur service in Washington, DC" }],
+    images: [{ url: `${SITE}${photos.hero}`, alt: "A man in a navy suit checking his phone beside a black Mercedes S-Class outside an arched stone hotel" }],
   },
   twitter: { card: "summary_large_image", title, description, images: [`${SITE}${photos.hero}`] },
 };
@@ -179,7 +179,7 @@ export default function KennedyCenterHonorsPage() {
       <main id="top" className="overflow-x-clip bg-[#f8f6f1] text-[#211f1b] selection:bg-[#dfc69b] selection:text-black">
         <section aria-labelledby="honors-heading" className="relative isolate overflow-hidden bg-[#111310] text-white">
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 lg:left-[40%]">
-            <Image src={photos.hero} alt="" fill priority sizes="(min-width: 1024px) 65vw, 100vw" className="object-cover object-center opacity-45 lg:opacity-70" />
+            <Image src={photos.hero} alt="A man in a navy suit checking his phone beside a black Mercedes S-Class outside an arched stone hotel" fill priority sizes="(min-width: 1024px) 65vw, 100vw" className="object-cover object-center opacity-45 lg:opacity-70" />
             <div className="absolute inset-0 bg-gradient-to-r from-[#111310] via-[#111310]/65 to-[#111310]/10" />
             <div className="absolute inset-0 bg-gradient-to-t from-[#111310] via-transparent to-[#111310]/30" />
           </div>
@@ -338,7 +338,7 @@ export default function KennedyCenterHonorsPage() {
 
         <section aria-labelledby="closing-heading" className="relative isolate bg-[#111310] text-white [clip-path:inset(0)]">
           {/* No transformed ancestor: desktop image stays fixed, clipped to this box. */}
-          <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 md:fixed motion-reduce:!absolute"><Image src={photos.closing} alt="" fill sizes="100vw" className="object-cover object-center" /></div>
+          <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 md:fixed motion-reduce:!absolute"><Image src={photos.closing} alt="A chauffeur holding the rear door of a black Mercedes as a woman steps out" fill sizes="100vw" className="object-cover object-center" /></div>
           {/* Overlay belongs to the section, so it always covers its complete height. */}
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 bg-black/75" />
           <div className={`${wrap} flex flex-col justify-between gap-9 py-16 md:py-20 lg:flex-row lg:items-end`}>

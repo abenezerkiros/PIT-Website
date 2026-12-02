@@ -127,7 +127,7 @@ export default function ConversationSection({
           >
             <Image
               src={imageSrc}
-              alt=""
+              alt="The US Capitol in Washington DC, seen from the west front"
               fill
               sizes="100vw"
               className="object-cover object-center"

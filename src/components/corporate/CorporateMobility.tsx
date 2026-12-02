@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import Image from "next/image";
 import { motion, useReducedMotion } from "framer-motion";
-
+import CorporateInquiry from "@/components/inquiries/CorporateInquiry";
 // Existing public-site assets. Swap these for corporate photography when ready.
 const images = {
   arrival: "/Corporate-Hero.jpg",
@@ -46,7 +46,7 @@ function ContactLink({
 }) {
   return (
     <a
-      href="/#contact"
+      href="#contact"
       className="group relative isolate inline-flex min-h-[50px] max-w-full items-center justify-center gap-5 overflow-hidden border border-[#a59067] bg-[#806b43] px-6 py-4 text-left text-[11px] font-semibold uppercase leading-5 tracking-[0.1em] text-white transition-colors hover:bg-[#a38d65] hover:text-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#d5bc89] motion-reduce:transition-none"
     >
       <span
@@ -182,7 +182,7 @@ export default function CorporateMobilityOptionTwo() {
  <div className="absolute inset-0 -z-10">
   <Image
     src={images.arrival}
-    alt=""
+    alt="An executive with coffee and a tablet in the back seat of a car"
     fill
     priority
     sizes="100vw"
@@ -298,7 +298,7 @@ export default function CorporateMobilityOptionTwo() {
         >
           <Image
             src={images.journey}
-            alt=""
+            alt="Two men in suits walking toward a van with its side door open"
             fill
             sizes="100vw"
             className="object-cover object-center"
@@ -419,7 +419,7 @@ export default function CorporateMobilityOptionTwo() {
           ))}
         </div>
       </div>
-
+      <CorporateInquiry />
       <section
         aria-labelledby="corporate-contact-heading"
         className="relative isolate bg-[#161713] text-white [clip-path:inset(0)]"
@@ -430,7 +430,7 @@ export default function CorporateMobilityOptionTwo() {
         >
           <Image
             src={images.closing}
-            alt=""
+            alt="A man in a grey suit with a tablet beside the open door of a black van"
             fill
             sizes="100vw"
             className="object-cover object-center"

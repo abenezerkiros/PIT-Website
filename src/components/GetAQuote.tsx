@@ -21,7 +21,7 @@ export default function GetAQuote() {
       >
         <Image
           src={bannerImage}
-          alt=""
+          alt="A chauffeur holding the rear door of a black Mercedes as a woman steps out"
           fill
           sizes="100vw"
           className="object-cover object-center"

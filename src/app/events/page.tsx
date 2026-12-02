@@ -5,10 +5,10 @@ import EventMobility from "@/components/events/EventMobility";
 import { ServiceStructuredData } from "@/components/StructuredData";
 
 const title =
-  "Wedding & Event Transportation | Premier International Transportation";
+  "Wedding & Event Transportation in DC | Premier";
 
 const description =
-  "Effortless mobility for life’s defining days. Chauffeur service and coordinated guest transportation for weddings, galas, and celebrations.";
+  "Wedding and event transportation in Washington DC: chauffeured sedans, SUVs, Sprinters and coaches, with a coordinator on site.";
 
 const url = "https://www.pitdrives.com/events";
 const image = "https://www.pitdrives.com/hero.png";

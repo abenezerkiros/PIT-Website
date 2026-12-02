@@ -3,12 +3,12 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import HotelMobility from "@/components/hotels/HotelMobility";
 import { ServiceStructuredData } from "@/components/StructuredData";
-
+import HotelInquiry from "@/components/inquiries/HotelInquiry";
 const title =
-  "Hotel Partnerships | Premier International Transportation";
+  "Hotel Car Service Partner in Washington DC | Premier";
 
 const description =
-  "Gracious mobility for distinguished hotels. Premier partners with your concierge team to care for every guest journey, from airport transfers to the last departure.";
+  "A chauffeur partner for Washington DC hotels, working with your concierge team from the first airport transfer to the last departure.";
 
 const url = "https://www.pitdrives.com/hotels";
 const image = "https://www.pitdrives.com/hero.png";
@@ -50,6 +50,7 @@ export default function HotelsPage() {
       	<ServiceStructuredData service="hotels" />
       <Navbar />
       <HotelMobility />
+      <HotelInquiry />
       <Footer />
     </>
   );

@@ -48,7 +48,7 @@ export default function GlobalStandard({
       >
         <Image
           src={imageSrc}
-          alt=""
+          alt="An illustrated gold globe made of connected points of light"
           fill
           sizes="100vw"
           className="object-cover object-center"

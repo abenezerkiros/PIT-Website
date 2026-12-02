@@ -10,6 +10,8 @@ const pages = [
   { path: "/events", updatedAt: "2026-11-20" },
   { path: "/diplomatic", updatedAt: "2026-11-20" },
   { path: "/dc-events/kennedy-center-honors", updatedAt: "2026-11-21" },
+  { path: "/airport-car-service", updatedAt: "2026-11-28" },
+  { path: "/contact", updatedAt: "2026-12-2" },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

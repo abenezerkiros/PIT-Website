@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import Image from "next/image";
 import { motion, useReducedMotion } from "framer-motion";
-
+import EventInquiry from "@/components/inquiries/EventInquiry";
 // Existing public-site assets. Swap these for licensed event photography when ready.
 const images = {
   gala:"/gala.jpg",
@@ -49,7 +49,7 @@ function ContactLink({
 }) {
   return (
     <a
-      href="/#contact"
+      href="#contact"
       className="group relative isolate inline-flex min-h-[50px] max-w-full items-center justify-center gap-5 overflow-hidden border border-[#a59067] bg-[#806b43] px-6 py-4 text-left text-[11px] font-semibold uppercase leading-5 tracking-[0.1em] text-white transition-colors hover:bg-[#a38d65] hover:text-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#d5bc89] motion-reduce:transition-none"
     >
       <span
@@ -148,10 +148,12 @@ const details = {
 
 function Photo({
   src,
+  alt = "",          // add alt prop
   className = "",
   priority = false,
 }: {
   src: string;
+  alt?: string;      // add to the type
   className?: string;
   priority?: boolean;
 }) {
@@ -159,7 +161,7 @@ function Photo({
     <div className={`relative overflow-hidden bg-[#ded8cc] ${className}`}>
       <Image
         src={src}
-        alt=""
+        alt={alt}      // forward it
         fill
         priority={priority}
         sizes="(min-width: 1024px) 50vw, 100vw"
@@ -172,10 +174,12 @@ function Photo({
 function FixedPhoto({
   children,
   src,
+  alt = "",
   className = "",
 }: {
   children: ReactNode;
   src: string;
+  alt?: string;
   className?: string;
 }) {
   const reduced = useReducedMotion();
@@ -189,7 +193,7 @@ function FixedPhoto({
       >
         <Image
           src={src}
-          alt=""
+          alt={alt}
           fill
           sizes="100vw"
           className="object-cover object-center"
@@ -249,6 +253,7 @@ export default function EventMobility() {
           <Reveal direction="left">
             <Photo
               src={images.gala}
+              alt="Guests in evening dress with champagne at a gala in a gilded hall"
               priority
               className="h-[190px] md:h-[330px] lg:h-[410px]"
             />
@@ -256,12 +261,13 @@ export default function EventMobility() {
           <Reveal delay={0.12}>
   <Photo
     src={images.arrival}
+    alt="A groom with a bouquet holding the bride's hand at the open rear door of a black car"
     priority
     className="h-[350px] md:h-[480px] lg:h-[580px] object-contain"
   />
 </Reveal>
           <Reveal direction="right" delay={0.2} className="hidden md:block">
-            <Photo src={images.celebrations} className="h-[330px] lg:h-[410px]" />
+            <Photo src={images.celebrations} alt="Guests laughing with champagne at an evening outdoor party under string lights" className="h-[330px] lg:h-[410px]" />
           </Reveal>
         </div>
         <p className="mt-7 text-center text-[11px] uppercase tracking-[0.22em] text-[#8a7350]">
@@ -310,6 +316,7 @@ export default function EventMobility() {
           <Reveal direction="left" className="relative">
             <Photo
               src={images.welcome}
+              alt="A smiling man on the phone at a desk with a laptop"
               className="aspect-[4/3] lg:aspect-[5/4]"
             />
             <div
@@ -372,7 +379,7 @@ export default function EventMobility() {
       </section>
 
       <section aria-labelledby="events-coordinator-heading">
-        <FixedPhoto src={images.journey}>
+        <FixedPhoto src={images.journey} alt="A woman in a blue shirt with a tablet greeting travelers with bags beside a black coach bus">
           <div
             className={`${container} grid items-center gap-8 py-20 lg:min-h-[450px] lg:grid-cols-[0.9fr_1.1fr] lg:gap-20 md:py-24`}
           >
@@ -414,7 +421,7 @@ export default function EventMobility() {
             <p className={`${body} mt-7`}>{details.live.text}</p>
           </Reveal>
           <Reveal direction="right">
-            <Photo src={images.couple} className="aspect-[4/3]" />
+            <Photo src={images.couple} alt="A groom twirling the bride beside a black Mercedes in a courtyard" className="aspect-[4/3]" />
           </Reveal>
         </div>
       </section>
@@ -451,12 +458,12 @@ export default function EventMobility() {
           </Reveal>
         </div>
       </section>
-
+      <EventInquiry />
       <section
         aria-labelledby="events-closing-heading"
         className="px-0 py-0 md:px-10 md:py-16 lg:px-16"
       >
-        <FixedPhoto src={images.closing} className="mx-auto max-w-[1480px]">
+        <FixedPhoto src={images.closing} alt="Guests celebrating at dusk beside the open door of a black van" className="mx-auto max-w-[1480px]">
           <Reveal className="mx-auto max-w-[1000px] px-6 py-20 text-center md:px-12 md:py-24">
             <p className="text-xs uppercase tracking-[0.22em] text-[#d5bc89]">
               Until the last goodnight

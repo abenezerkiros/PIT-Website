@@ -125,7 +125,7 @@ export default function ExecutiveMobility() {
         >
           <Image
             src={images.hero}
-            alt=""
+            alt="An executive on a phone call in the back seat of a car"
             fill
             priority
             sizes="100vw"
@@ -188,7 +188,7 @@ export default function ExecutiveMobility() {
                 className={
                   "inline-flex items-center gap-4 border-b border-white/30 py-2.5 text-xs"
                 }
-                href="/#contact"
+                href="/contact"
               >
                 Speak with our team
                 <Arrow />
@@ -587,7 +587,7 @@ export default function ExecutiveMobility() {
         >
           <Image
             src={images.closing}
-            alt=""
+            alt="A chauffeur holding the rear door of a black Mercedes as a woman steps out"
             fill
             sizes="100vw"
             className={"object-cover object-center"}
@@ -625,7 +625,7 @@ export default function ExecutiveMobility() {
               className={
                 "inline-flex min-h-[50px] items-center justify-between gap-6 border border-[#a59067] bg-[#806b43] px-6 py-[15px] text-[11px] font-semibold uppercase leading-relaxed tracking-[0.09em] text-white transition-colors hover:bg-[#a38d65] [&_svg]:shrink-0"
               }
-              href="/#contact"
+              href="/contact"
             >
               Speak with our Client Experience Team
               <Arrow />
