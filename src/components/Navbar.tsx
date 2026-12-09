@@ -157,7 +157,20 @@ function ServicesMenu({
     >
       <span className="flex items-center justify-between gap-4 text-[15px] font-[450] text-[#d5bc89] group-hover:text-white">
         {service.label}
-        <span aria-hidden="true">↗</span>
+        <svg
+  aria-hidden="true"
+  width="16"
+  height="16"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  strokeWidth="1.5"
+  strokeLinecap="round"
+  strokeLinejoin="round"
+  className="shrink-0"
+>
+  <path d="M7 17 17 7M7 7h10v10" />
+</svg>
       </span>
 
       <span className="mt-1 block text-xs leading-5 text-white/55">
