@@ -150,7 +150,7 @@ export async function POST(request: Request) {
         // Clicking Reply will reply directly to the customer.
         replyTo: booking.email,
 
-        subject: `New Reservation Request — ${booking.traveler}`,
+        subject: `Reservation Enquiry — ${booking.contactName}`,
 
         html: `
           <!DOCTYPE html>

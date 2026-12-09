@@ -3,15 +3,15 @@
 import { useId } from "react";
 import Image from "next/image";
 
-const partners = [
-  { src: "/Partnerlogo1.jpeg", name: "The Jefferson, Washington DC logo" },
-  { src: "/Partnerlogo2.png", name: "Motion Picture Association of America logo" },
-  { src: "/Partnerlogo3.png", name: "Bio logo" },
-  { src: "/Partnerlogo4.png", name: "Thurgood Marshall College Fund logo" },
-  { src: "/Partnerlogo5.png", name: "NAACP logo" },
-  { src: "/Partnerlogo6.png", name: "QC monogram logo" },
-  { src: "/Partnerlogo7.png", name: "Caterpillar logo" },
-  { src: "/Partnerlogo8.png", name: "Hartbeat logo" },
+const partners: { src: string; name: string; href: string | null }[] = [
+  { src: "/Partnerlogo1.jpeg", name: "The Jefferson, Washington DC logo", href: "https://www.jeffersondc.com/" },
+  { src: "/Partnerlogo2.png", name: "Motion Picture Association of America logo", href: "https://www.motionpictures.org/" },
+  { src: "/Partnerlogo3.png", name: "Bio logo", href: "https://www.bio.org/" },
+  { src: "/Partnerlogo4.png", name: "Thurgood Marshall College Fund logo", href: "https://tmcf.org/" },
+  { src: "/Partnerlogo5.png", name: "NAACP logo", href: "https://naacp.org/" },
+  { src: "/Partnerlogo6.png", name: "Quill Creative Event Design logo", href: "https://qceventdesign.com/" },
+  { src: "/Partnerlogo7.png", name: "Caterpillar logo", href: "https://www.caterpillar.com/" },
+  { src: "/Partnerlogo8.png", name: "Hartbeat logo", href: "https://www.hartbeat.com/" },
 ];
 
 export default function HomePartners() {
@@ -21,17 +21,17 @@ export default function HomePartners() {
     <section
       id="partners"
       aria-labelledby={`${uid}-heading`}
-      className="w-full overflow-hidden bg-[#15110D] py-20 text-[#EAE3CB] md:py-28 lg:py-36"
+      className="w-full overflow-hidden bg-[#Fff] py-16 text-[#15110D] md:py-24"
     >
       <div className="mx-auto max-w-[1920px] px-6 md:px-12 lg:px-[6.65vw]">
-        <div className="mx-auto max-w-[1360px] text-center">
+        <div className="mx-auto max-w-[1000px] text-center">
           <p className="mb-8 flex items-center justify-center gap-3 text-[10px] font-medium uppercase tracking-[0.28em] text-[#B79150] md:mb-10 md:text-xs">
             <span aria-hidden="true" className="size-[7px] shrink-0 rounded-full bg-[#9E1A17]" />
             Partners
           </p>
           <h2
             id={`${uid}-heading`}
-            className="text-[clamp(2.25rem,4vw,5rem)] font-normal leading-[1.13] tracking-[-0.035em] [text-wrap:balance]"
+            className="text-[clamp(2rem,3.2vw,3.75rem)] font-normal leading-[1.13] tracking-[-0.035em] [text-wrap:balance]"
             style={{ fontFamily: "var(--font-heading), Georgia, serif" }}
           >
             The institutions that trust us with the world&apos;s most important{" "}
@@ -40,7 +40,7 @@ export default function HomePartners() {
         </div>
 
         <div
-          className="partners-window relative mt-12 overflow-hidden md:mt-16 lg:mt-24"
+          className="partners-window relative mx-auto mt-12 max-w-[1100px] overflow-hidden md:mt-16"
           role="region"
           aria-label="Our partners — hover or focus to pause scrolling"
           tabIndex={0}
@@ -52,17 +52,34 @@ export default function HomePartners() {
                 className="partners-group flex shrink-0 items-center"
                 aria-hidden={copy === 1 ? true : undefined}
               >
-                {partners.map(partner => (
-                  <div key={partner.src} className="partner-card relative shrink-0 overflow-hidden bg-[#F6F1E7]">
+                {partners.map(partner => {
+                  const logo = (
                     <Image
                       src={partner.src}
                       alt={copy === 0 ? partner.name : ""}
                       fill
-                      sizes="(min-width: 1920px) 400px, (min-width: 1024px) 22vw, (min-width: 640px) 44vw, 72vw"
-                      className="object-contain p-6 mix-blend-multiply md:p-8"
+                      sizes="(min-width: 768px) 180px, 130px"
+                      className="object-contain mix-blend-multiply"
                     />
-                  </div>
-                ))}
+                  );
+                  return partner.href ? (
+                    <a
+                      key={partner.src}
+                      href={partner.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      tabIndex={copy === 1 ? -1 : undefined}
+                      aria-label={`${partner.name.replace(/ logo$/, "")} website (opens in a new tab)`}
+                      className="partner-card relative block shrink-0 overflow-hidden rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-[#9E1A17]"
+                    >
+                      {logo}
+                    </a>
+                  ) : (
+                    <div key={partner.src} className="partner-card relative shrink-0 overflow-hidden">
+                      {logo}
+                    </div>
+                  );
+                })}
               </div>
             ))}
           </div>
@@ -71,8 +88,26 @@ export default function HomePartners() {
 
       <style jsx>{`
         .partners-window {
-          --card-width: min(72vw, 300px);
-          --card-gap: 16px;
+          --card-width: 130px;
+          --card-gap: clamp(48px, 6vw, 80px);
+        }
+        .partners-window::before,
+        .partners-window::after {
+          content: "";
+          position: absolute;
+          top: 0;
+          bottom: 0;
+          width: 10%;
+          z-index: 1;
+          pointer-events: none;
+        }
+        .partners-window::before {
+          left: 0;
+          background: linear-gradient(to right, #fff, transparent);
+        }
+        .partners-window::after {
+          right: 0;
+          background: linear-gradient(to left, #fff, transparent);
         }
         .partners-window:focus-visible {
           outline: 2px solid #b79150;
@@ -87,7 +122,7 @@ export default function HomePartners() {
         }
         .partner-card {
           width: var(--card-width);
-          aspect-ratio: 1.76;
+          height: var(--card-width);
         }
         .partners-window:hover .partners-track,
         .partners-window:focus-within .partners-track {
@@ -97,31 +132,21 @@ export default function HomePartners() {
           from { transform: translateX(0); }
           to { transform: translateX(-50%); }
         }
-        @media (min-width: 640px) {
-          .partners-window {
-            --card-width: calc((100vw - 120px) / 2);
-            --card-gap: 24px;
-          }
-        }
-        @media (min-width: 1024px) {
-          .partners-window {
-            --card-width: calc((min(100vw, 1920px) - 13.3vw - 72px) / 4);
-          }
+        @media (min-width: 768px) {
+          .partners-window { --card-width: 180px; }
         }
         @media (prefers-reduced-motion: reduce) {
           .partners-track { width: 100%; animation: none; }
           .partners-group {
-            display: grid;
             width: 100%;
-            grid-template-columns: repeat(2, minmax(0, 1fr));
-            gap: 16px;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 32px;
             padding-right: 0;
           }
-          .partner-card { width: 100%; }
           .partners-group[aria-hidden="true"] { display: none; }
-        }
-        @media (min-width: 1024px) and (prefers-reduced-motion: reduce) {
-          .partners-group { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+          .partners-window::before,
+          .partners-window::after { display: none; }
         }
       `}</style>
     </section>

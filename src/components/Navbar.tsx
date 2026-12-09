@@ -1,6 +1,13 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
+import { Jost } from "next/font/google";
+
+// Scoped to this navigation; the site's heading/body fonts stay in the layout.
+const jost = Jost({
+  subsets: ["latin"],
+  display: "swap",
+});
 const BOOKING_URL = "https://book.mylimobiz.com/v4/pittransportation";
 const navLinks = [
   { label: "About", href: "/#about" },
@@ -111,7 +118,7 @@ function ServicesMenu({
         aria-expanded={open}
         aria-controls={panelId}
         onClick={() => toggle(!open)}
-        className={`inline-flex items-center gap-2 px-2 text-[16px] font-medium uppercase tracking-[0.06em] text-[#b7a071] transition-colors hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#c9a227] ${mobile ? "min-h-[50px] w-full justify-between" : "min-h-[44px] whitespace-nowrap leading-none"}`}
+        className={`inline-flex items-center gap-2 px-2 text-[16px] font-[450] uppercase tracking-[0.06em] text-[#b7a071] transition-colors hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#c9a227] ${mobile ? "min-h-[50px] w-full justify-between" : "min-h-[44px] whitespace-nowrap leading-none"}`}
       >
         Services
         <svg
@@ -148,7 +155,7 @@ function ServicesMenu({
       }}
       className="group block rounded-sm px-4 py-3 transition-colors hover:bg-white/[0.06] focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#c9a227]"
     >
-      <span className="flex items-center justify-between gap-4 text-[15px] font-medium text-[#d5bc89] group-hover:text-white">
+      <span className="flex items-center justify-between gap-4 text-[15px] font-[450] text-[#d5bc89] group-hover:text-white">
         {service.label}
         <span aria-hidden="true">↗</span>
       </span>
@@ -199,11 +206,11 @@ function PhoneLink({
       <span
         className={`${expanded ? "flex" : "hidden md:flex"} flex-col gap-1`}
       >
-        <span className="text-[10px] font-medium uppercase leading-none tracking-[0.14em] text-white/45">
+        <span className="text-[10px] font-[450] uppercase leading-none tracking-[0.14em] text-white/45">
           Call Premier
         </span>
         <span
-          className={`${expanded ? "text-[16px]" : "text-[14px]"} whitespace-nowrap font-medium leading-5 tracking-[0.02em] text-white/85 transition-colors group-hover:text-[#d5bc89]`}
+          className={`${expanded ? "text-[16px]" : "text-[14px]"} whitespace-nowrap font-[450] leading-5 tracking-[0.02em] text-white/85 transition-colors group-hover:text-[#d5bc89]`}
         >
           +1-888-412-9150
         </span>
@@ -225,7 +232,7 @@ function ReserveButton({
       target="_blank"
       rel="noopener noreferrer"
       onClick={onClick}
-      className={`reserve-button relative isolate min-h-[44px] shrink-0 items-center justify-center overflow-hidden rounded-sm px-5 py-3 text-[13px] font-semibold leading-5 tracking-[0.06em] ${className}`}
+      className={`reserve-button relative isolate min-h-[44px] shrink-0 items-center justify-center overflow-hidden rounded-sm px-5 py-3 text-[13px] font-medium leading-5 tracking-[0.06em] ${className}`}
     >
       <span
         aria-hidden="true"
@@ -289,7 +296,7 @@ export default function Navbar() {
   }, []);
   return (
     <header
-      className={`sticky top-0 z-50 w-full transition-[background-color,box-shadow,transform] duration-300 ease-out motion-reduce:transition-none ${
+      className={`${jost.className} font-normal sticky top-0 z-50 w-full transition-[background-color,box-shadow,transform] duration-300 ease-out motion-reduce:transition-none ${
         isScrolled || isMobileMenuOpen
           ? "bg-black/90 shadow-[0_6px_24px_rgba(0,0,0,0.2)] backdrop-blur-xl"
           : "bg-black"
@@ -331,7 +338,7 @@ export default function Navbar() {
               <a
                 key={link.href}
                 href={link.href}
-                className="inline-flex min-h-[44px] items-center whitespace-nowrap px-2 text-[16px] font-medium uppercase leading-none tracking-[0.06em] text-[#b7a071] transition-colors duration-200 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#c9a227]"
+                className="inline-flex min-h-[44px] items-center whitespace-nowrap px-2 text-[16px] font-[450] uppercase leading-none tracking-[0.06em] text-[#b7a071] transition-colors duration-200 hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#c9a227]"
               >
                 {link.label}
               </a>
@@ -390,7 +397,7 @@ export default function Navbar() {
                 key={link.href}
                 href={link.href}
                 onClick={() => setIsMobileMenuOpen(false)}
-                className="flex min-h-[50px] items-center border-b border-white/[0.06] px-2 text-[16px] font-medium uppercase tracking-[0.06em] text-[#b7a071] transition-colors hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#c9a227]"
+                className="flex min-h-[50px] items-center border-b border-white/[0.06] px-2 text-[16px] font-[450] uppercase tracking-[0.06em] text-[#b7a071] transition-colors hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#c9a227]"
               >
                 {link.label}
               </a>

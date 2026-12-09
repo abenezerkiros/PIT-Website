@@ -1,5 +1,6 @@
 "use client";
 import { useRef, useState, useEffect } from "react";
+import { receiveJourney, money } from "@/lib/journey-quote";
 import type { FormEvent } from "react";
 import { createPortal } from "react-dom";
 import {
@@ -502,6 +503,26 @@ export default function BookingSection({
   const [step, setStep] = useState(0);
   const [direction, setDirection] = useState(1);
   const [values, setValues] = useState(initialValues);
+  const [quoteAreas, setQuoteAreas] = useState<{ pickup: string; dropoff: string } | null>(null);
+  // Only an explicit quote handoff fills the existing form; nothing submits here.
+  useEffect(() => receiveJourney((journey) => {
+    setQuoteAreas({ pickup: journey.pickup, dropoff: journey.dropoff });
+    setValues(previous => ({
+      ...previous,
+      pickup: journey.pickup,
+      dropoff: journey.dropoff,
+      date: journey.date,
+      time: journey.time,
+      preferences: [
+        previous.preferences.replace(/\[Quote calculator\][\s\S]*?\[\/Quote calculator\]/g, "").trim(),
+        `[Quote calculator] One-way route: ${journey.pickup} to ${journey.dropoff}. Vehicle requested: ${journey.vehicle}. ${journey.estimate === null ? "Custom quote requested." : `Displayed estimate: ${money(journey.estimate)} (2026 rates; subject to confirmation and extras).`} [/Quote calculator]`,
+      ].filter(Boolean).join("\n\n"),
+    }));
+    setStep(1);
+    setSubmitted(false);
+    setError("");
+  }), []);
+
   const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
   const [error, setError] = useState("");
@@ -537,6 +558,12 @@ export default function BookingSection({
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     if (!formRef.current?.reportValidity()) return;
+    if (quoteAreas && (step === 1 || lastStep) &&
+      (values.pickup.trim() === quoteAreas.pickup || values.dropoff.trim() === quoteAreas.dropoff)) {
+      setError("Please replace the selected areas with your exact pickup and destination addresses (or airport terminal) before continuing.");
+      setStep(1);
+      return;
+    }
     if (!lastStep) {
       navigate(step + 1);
       return;
@@ -649,6 +676,7 @@ export default function BookingSection({
       aria-labelledby="booking-section-heading"
       className="relative isolate scroll-mt-24 overflow-x-clip border-y border-[#c5b58e] bg-[#eee7d8] px-6 py-16 text-[#20201d] md:px-[72px] md:py-24"
     >
+      <span id="book" aria-hidden="true" className="absolute top-0 scroll-mt-24" />
       <div
         aria-hidden="true"
         className="absolute inset-x-0 top-0 h-1 bg-[#957e5e]"
@@ -665,7 +693,7 @@ export default function BookingSection({
           transition={entranceTransition}
         >
           <p className="mb-4 text-xs font-medium uppercase tracking-[0.24em] text-[#806b43]">
-            Book your journey
+            Enquire about your journey
           </p>
           <h2
             id="booking-section-heading"
@@ -835,6 +863,9 @@ export default function BookingSection({
                   ))}
                 </div>
               </div>
+              {quoteAreas && step === 1 && <p className="mb-5 rounded-lg border border-[#957e5e]/40 bg-[#957e5e]/10 p-4 text-sm leading-6">
+                Your one-way quote: {quoteAreas.pickup} → {quoteAreas.dropoff}. Please replace the areas below with the exact addresses or airport terminals. If you change the route to a different area, our team will revise the estimate.
+              </p>}
               <form ref={formRef} onSubmit={handleSubmit}>
                 <AnimatePresence mode="wait" initial={false}>
                   <motion.div

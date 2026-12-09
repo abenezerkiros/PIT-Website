@@ -10,6 +10,7 @@ import HomeSeasonAhead from "@/components/home-preview/HomeSeasonAhead";
 import Navbar from "@/components/Navbar";
 import HomeClosing from "@/components/home-preview/HomeClosing";
 import HomeFooter from "@/components/home-preview/HomeFooter";
+import Booking from "@/components/Booking copy";
 // Test route only; leave the existing src/app/page.tsx untouched.
 export const metadata: Metadata = {
   title: "Homepage design preview | Premier",
@@ -31,6 +32,7 @@ export default function HomePreviewPage() {
       <HomeOccasions /> 
       <HomePartners />
       <HomeSeasonAhead />
+      <Booking/>
       <HomeClosing />
       <HomeFooter />
     </main>
