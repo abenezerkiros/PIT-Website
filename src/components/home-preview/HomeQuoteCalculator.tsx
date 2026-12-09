@@ -116,7 +116,7 @@ export default function HomeQuoteCalculator() {
 >
   Speak with our team
 </a></div>
-          <p className="mt-5 text-xs text-[#EAE3CB]/70">Moving a group or an event? <a className="underline underline-offset-4" href="/event-group-transportation-washington-dc#event-inquiry">Request a proposal</a></p>
+          <p className="mt-5 text-xs text-[#EAE3CB]/70">Moving a group or an event? <a className="underline underline-offset-4" href="/event-group-transportation-washington-dc#contact">Request a proposal</a></p>
           {error && <p role="alert" className="mt-4 text-sm text-[#EDE2CD]">{error}</p>}
         </div>
       </form>

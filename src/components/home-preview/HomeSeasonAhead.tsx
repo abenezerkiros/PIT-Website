@@ -90,7 +90,7 @@ export default function HomeSeasonAhead() {
         <p className="mt-10 text-base leading-8 text-[#59412E] md:mt-16">
           Planning something we haven’t listed?{" "}
           <Link
-            href="/event-group-transportation-washington-dc#event-inquiry"
+            href="/event-group-transportation-washington-dc#contact"
             className="font-semibold text-[#9E1A17] underline decoration-1 underline-offset-[6px] hover:text-[#7C1512] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#9E1A17]"
           >
             Tell us about your occasion

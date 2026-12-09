@@ -56,7 +56,7 @@ function Eyebrow({ children }: { children: ReactNode }) {
   return <p className="mb-5 text-xs font-medium uppercase tracking-[0.2em] text-[#957e5e]">{children}</p>;
 }
 function InquiryButton({ children }: { children: ReactNode }) {
-  return <a href="#event-inquiry" className={goldButton}>{children}<Arrow /></a>;
+  return <a href="#contact" className={goldButton}>{children}<Arrow /></a>;
 }
 function ReserveLink() {
   return <p className="mt-6 text-sm leading-7 text-white/65">Only need one car? Book it online. <a href={bookingUrl} target="_blank" rel="noopener noreferrer" className="ml-1 inline-block text-[#d5bc89] underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#b7a071]">Reserve a car <span aria-hidden="true">↗</span></a></p>;

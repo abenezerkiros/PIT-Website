@@ -8,7 +8,7 @@ const url = "https://www.pitdrives.com/walter-e-washington-convention-center-tra
 const title = "TRB Annual Meeting 2027 Chauffeur | Convention Center DC";
 const description = "Chauffeured transportation for the TRB Annual Meeting, January 10 to 14, 2027, at the Walter E. Washington Convention Center, planned around your budget.";
 // Publish the Event & Group page first. Use /#contact here until it is live.
-const inquiryUrl = "/event-group-transportation-washington-dc#event-inquiry";
+const inquiryUrl = "/event-group-transportation-washington-dc#contact";
 const bookingUrl = "https://book.mylimobiz.com/v4/pittransportation";
 const officialEvent = "https://www.nationalacademies.org/events/887";
 const officialTravel = "https://www.nationalacademies.org/events/887/hotels-and-travel-2";
