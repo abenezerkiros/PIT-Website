@@ -51,14 +51,13 @@ export default function HomeHero({
 
         {/* Always visible in the initial HTML. Uses the site's heading family. */}
         <h1 id="home-hero-heading"
-          className="mt-7 text-[clamp(74px,16vw,132px)] font-normal leading-[0.93] tracking-[-0.065em] lg:mt-8 lg:text-[clamp(110px,11.5vw,240px)]"
-          style={{ fontFamily: "var(--font-heading), Georgia, serif" }}
+className="mt-7 text-[clamp(69px,calc(16vw_-_5px),127px)] font-normal leading-[0.93] tracking-[-0.065em] lg:mt-8 lg:text-[clamp(105px,calc(11.5vw_-_5px),235px)]"          style={{ fontFamily: "var(--font-heading), Georgia, serif" }}
         >
           <span className="block whitespace-nowrap">The day</span>
           <span className="mt-2 block whitespace-nowrap lg:mt-4">is <em className="font-normal text-[var(--hero-gold)]">yours.</em></span>
         </h1>
 
-        <p className="mt-8 text-[clamp(26px,5.8vw,40px)] font-normal leading-[1.18] tracking-[-0.025em] lg:mt-[clamp(42px,8vh,90px)] lg:text-[clamp(32px,2.7vw,56px)]"
+        <p className="mt-8 text-[clamp(21px,calc(5.8vw_-_5px),35px)] font-normal leading-[1.18] tracking-[-0.025em] lg:mt-[clamp(42px,8vh,90px)] lg:text-[clamp(27px,calc(2.7vw_-_5px),51px)]"
           style={{ fontFamily: "var(--font-heading), Georgia, serif" }}
         >
           Every arrival<br />is an occasion.
