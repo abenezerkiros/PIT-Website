@@ -18,7 +18,7 @@ const heading =
   "font-normal tracking-[-0.035em] leading-[1.12] [font-family:var(--font-heading),Georgia,serif]";
 const body = "text-[17px] leading-[1.85] text-[#666159] md:text-lg";
 const eyebrow =
-  "text-[10px] font-medium uppercase leading-6 tracking-[0.22em] text-[#957e5e]";
+  "text-[10px] font-medium uppercase leading-6 tracking-[0.22em] text-[#A3823D]";
 
 function Arrow() {
   return (
@@ -47,7 +47,7 @@ function ContactLink({
   return (
     <a
       href="#contact"
-      className="group relative isolate inline-flex min-h-[50px] max-w-full items-center justify-center gap-5 overflow-hidden border border-[#a59067] bg-[#806b43] px-6 py-4 text-left text-[11px] font-semibold uppercase leading-5 tracking-[0.1em] text-white transition-colors hover:bg-[#a38d65] hover:text-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#d5bc89] motion-reduce:transition-none"
+      className="group relative isolate inline-flex min-h-[50px] max-w-full items-center justify-center gap-5 overflow-hidden border border-[#B79150] bg-[#967533] px-6 py-4 text-left text-[11px] font-semibold uppercase leading-5 tracking-[0.1em] text-white transition-colors hover:bg-[#A3823D] hover:text-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B79150] motion-reduce:transition-none"
     >
       <span
         aria-hidden="true"
@@ -173,11 +173,11 @@ export default function CorporateMobilityOptionTwo() {
   return (
     <main
       id="top"
-      className="overflow-x-clip bg-[#f8f6f1] text-[#20221f] [font-family:var(--font-body),Arial,sans-serif]"
+      className="overflow-x-clip bg-[#EDE2CD] text-[#20221f] [font-family:var(--font-body),Arial,sans-serif]"
     >
       <section
         aria-labelledby="corporate-heading"
-        className="relative isolate overflow-hidden bg-black text-white"
+        className="relative isolate overflow-hidden bg-[#15110D] text-white"
       >
  <div className="absolute inset-0 -z-10">
   <Image
@@ -188,8 +188,8 @@ export default function CorporateMobilityOptionTwo() {
     sizes="100vw"
     className="object-cover object-center -scale-x-100"
   />
-  <div className="absolute inset-0 bg-black/40" />
-  <div className="absolute inset-0 bg-gradient-to-r from-black/85 via-black/40 to-transparent" />
+  <div className="absolute inset-0 bg-[#15110D]/40" />
+  <div className="absolute inset-0 bg-gradient-to-r from-[#15110D]/85 via-[#15110D]/40 to-transparent" />
 </div>
         <div
           className={`${container} flex min-h-[600px] flex-col justify-between py-8 md:min-h-[680px] md:py-10`}
@@ -205,7 +205,7 @@ export default function CorporateMobilityOptionTwo() {
             <span aria-current="page">Corporate mobility</span>
           </nav>
           <Reveal className="max-w-[820px] py-20" direction="left">
-            <p className="text-xs font-medium uppercase tracking-[0.22em] text-[#dfbf82]">
+            <p className="text-xs font-medium uppercase tracking-[0.22em] text-[#B79150]">
               Premier for business
             </p>
             <h1
@@ -225,15 +225,15 @@ export default function CorporateMobilityOptionTwo() {
             </div>
           </Reveal>
           <p className="border-t border-white/25 pt-5 text-xs uppercase tracking-[0.15em] text-white/80">
-            Roadshows <span className="mx-3 text-[#dfbf82]">/</span> Conferences{" "}
-            <span className="mx-3 text-[#dfbf82]">/</span> Corporate events
+            Roadshows <span className="mx-3 text-[#B79150]">/</span> Conferences{" "}
+            <span className="mx-3 text-[#B79150]">/</span> Corporate events
           </p>
         </div>
       </section>
 
       <section
         aria-label="Our approach at a glance"
-        className="border-b border-black/10 bg-white"
+        className="border-b border-black/10 bg-[#F6F1E7]"
       >
         <div
           className={`${container} grid gap-6 py-8 sm:grid-cols-3 sm:gap-8 md:py-10`}
@@ -249,7 +249,7 @@ export default function CorporateMobilityOptionTwo() {
             ],
             ["Clear to the last detail", "Agreed rates. Reconciled invoices."],
           ].map(([title, text]) => (
-            <div key={title} className="border-l-2 border-[#957e5e] pl-5">
+            <div key={title} className="border-l-2 border-[#B79150] pl-5">
               <p className="text-base font-medium">{title}</p>
               <p className="mt-2 text-sm leading-6 text-[#6b665e]">{text}</p>
             </div>
@@ -271,7 +271,7 @@ export default function CorporateMobilityOptionTwo() {
             >
               Your people travel.
               <br />
-              <span className="text-[#957e5e]">We carry the arrangements.</span>
+              <span className="text-[#A3823D]">We carry the arrangements.</span>
             </h2>
           </Reveal>
           <Reveal delay={0.12} direction="right">
@@ -290,7 +290,7 @@ export default function CorporateMobilityOptionTwo() {
 
       <section
         aria-label="Prepared for every movement"
-        className="relative isolate min-h-[260px] bg-[#161713] text-white [clip-path:inset(0)] md:min-h-[390px]"
+        className="relative isolate min-h-[260px] bg-[#15110D] text-white [clip-path:inset(0)] md:min-h-[390px]"
       >
         <div
           aria-hidden="true"
@@ -303,8 +303,8 @@ export default function CorporateMobilityOptionTwo() {
             sizes="100vw"
             className="object-cover object-center"
           />
-          <div className="absolute inset-0 bg-black/55" />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-black/10" />
+          <div className="absolute inset-0 bg-[#15110D]/55" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#15110D]/70 via-transparent to-[#15110D]/10" />
         </div>
         <div
           className={`${container} flex min-h-[260px] items-end py-10 md:min-h-[390px] md:py-14`}
@@ -337,7 +337,7 @@ export default function CorporateMobilityOptionTwo() {
                   key={chapter.id}
                   href={`#${chapter.id}`}
                   aria-current={active === chapter.id ? "location" : undefined}
-                  className={`flex min-h-11 items-center justify-between gap-3 border px-3 py-2 text-sm transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#957e5e] lg:border-x-0 lg:border-t-0 lg:px-0 lg:py-5 ${active === chapter.id ? "border-[#957e5e] text-[#806b43]" : "border-black/10 text-[#706a60] hover:text-black"}`}
+                  className={`flex min-h-11 items-center justify-between gap-3 border px-3 py-2 text-sm transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#B79150] lg:border-x-0 lg:border-t-0 lg:px-0 lg:py-5 ${active === chapter.id ? "border-[#B79150] text-[#967533]" : "border-black/10 text-[#706a60] hover:text-black"}`}
                 >
                   {chapter.label}
                   <span
@@ -394,7 +394,7 @@ export default function CorporateMobilityOptionTwo() {
                   ].map((service) => (
                     <li
                       key={service}
-                      className="border border-[#957e5e]/30 px-4 py-2 text-xs text-[#6e5e43]"
+                      className="border border-[#B79150]/30 px-4 py-2 text-xs text-[#6e5e43]"
                     >
                       {service}
                     </li>
@@ -419,10 +419,12 @@ export default function CorporateMobilityOptionTwo() {
           ))}
         </div>
       </div>
-      <CorporateInquiry />
+      <div className="[&>section]:bg-[#F6F1E7] [&>section>div>div:last-child]:bg-[#15110D] [&_option]:bg-[#15110D]">
+        <CorporateInquiry />
+      </div>
       <section
         aria-labelledby="corporate-contact-heading"
-        className="relative isolate bg-[#161713] text-white [clip-path:inset(0)]"
+        className="relative isolate bg-[#15110D] text-white [clip-path:inset(0)]"
       >
         <div
           aria-hidden="true"
@@ -435,14 +437,14 @@ export default function CorporateMobilityOptionTwo() {
             sizes="100vw"
             className="object-cover object-center"
           />
-          <div className="absolute inset-0 bg-black/65" />
-          <div className="absolute inset-0 bg-gradient-to-r from-black/35 via-transparent to-black/20" />
+          <div className="absolute inset-0 bg-[#15110D]/65" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#15110D]/35 via-transparent to-[#15110D]/20" />
         </div>
         <div
           className={`${container} grid items-center gap-10 py-16 md:py-20 lg:grid-cols-[1.4fr_0.6fr] lg:gap-16`}
         >
           <Reveal direction="left">
-            <p className="text-xs uppercase tracking-[0.2em] text-[#c6af83]">
+            <p className="text-xs uppercase tracking-[0.2em] text-[#B79150]">
               Every movement. Every detail.
             </p>
             <h2
@@ -454,7 +456,7 @@ export default function CorporateMobilityOptionTwo() {
             </h2>
           </Reveal>
           <Reveal direction="right">
-            <div className="border-l border-[#957e5e] pl-7">
+            <div className="border-l border-[#B79150] pl-7">
               <p className="mb-6 text-lg leading-8 text-white/75">
                 Start with your itinerary.
                 <br />
@@ -463,7 +465,7 @@ export default function CorporateMobilityOptionTwo() {
               <ContactLink>Speak with our team</ContactLink>
               <a
                 href="tel:+18884129150"
-                className="mt-5 block w-fit py-2 text-sm text-[#d8c4a1] underline decoration-[#957e5e]/50 underline-offset-4 hover:text-white"
+                className="mt-5 block w-fit py-2 text-sm text-[#B79150] underline decoration-[#B79150]/50 underline-offset-4 hover:text-white"
               >
                 +1-888-412-9150
               </a>

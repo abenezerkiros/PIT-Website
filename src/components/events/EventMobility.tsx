@@ -21,7 +21,7 @@ const heading =
   "font-normal tracking-[-0.035em] leading-[1.12] [font-family:var(--font-heading),Georgia,serif]";
 const body = "text-[17px] leading-[1.85] text-[#666159] md:text-lg";
 const eyebrow =
-  "text-[10px] font-medium uppercase leading-6 tracking-[0.22em] text-[#957e5e]";
+  "text-[10px] font-medium uppercase leading-6 tracking-[0.22em] text-[#A3823D]";
 
 function Arrow() {
   return (
@@ -50,7 +50,7 @@ function ContactLink({
   return (
     <a
       href="#contact"
-      className="group relative isolate inline-flex min-h-[50px] max-w-full items-center justify-center gap-5 overflow-hidden border border-[#a59067] bg-[#806b43] px-6 py-4 text-left text-[11px] font-semibold uppercase leading-5 tracking-[0.1em] text-white transition-colors hover:bg-[#a38d65] hover:text-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#d5bc89] motion-reduce:transition-none"
+      className="group relative isolate inline-flex min-h-[50px] max-w-full items-center justify-center gap-5 overflow-hidden border border-[#B79150] bg-[#967533] px-6 py-4 text-left text-[11px] font-semibold uppercase leading-5 tracking-[0.1em] text-white transition-colors hover:bg-[#A3823D] hover:text-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B79150] motion-reduce:transition-none"
     >
       <span
         aria-hidden="true"
@@ -158,7 +158,7 @@ function Photo({
   priority?: boolean;
 }) {
   return (
-    <div className={`relative overflow-hidden bg-[#ded8cc] ${className}`}>
+    <div className={`relative overflow-hidden bg-[#EDE2CD] ${className}`}>
       <Image
         src={src}
         alt={alt}      // forward it
@@ -185,7 +185,7 @@ function FixedPhoto({
   const reduced = useReducedMotion();
   return (
     <div
-      className={`relative isolate bg-[#141511] text-white [clip-path:inset(0)] ${className}`}
+      className={`relative isolate bg-[#15110D] text-white [clip-path:inset(0)] ${className}`}
     >
       <div
         aria-hidden="true"
@@ -198,8 +198,8 @@ function FixedPhoto({
           sizes="100vw"
           className="object-cover object-center"
         />
-        <div className="absolute inset-0 bg-black/65" />
-        <div className="absolute inset-0 bg-gradient-to-r from-black/20 via-transparent to-black/10" />
+        <div className="absolute inset-0 bg-[#15110D]/65" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#15110D]/20 via-transparent to-[#15110D]/10" />
       </div>
       {children}
     </div>
@@ -210,7 +210,7 @@ export default function EventMobility() {
   return (
     <main
       id="top"
-      className="overflow-x-clip bg-[#f8f6f1] text-[#24251f] [font-family:var(--font-body),Arial,sans-serif]"
+      className="overflow-x-clip bg-[#EDE2CD] text-[#24251f] [font-family:var(--font-body),Arial,sans-serif]"
     >
       <section
         aria-labelledby="events-heading"
@@ -234,14 +234,14 @@ export default function EventMobility() {
               className={`${heading} mx-auto mt-5 max-w-[960px] text-[clamp(39px,5.8vw,78px)] [text-wrap:balance]`}
             >
               Effortless Mobility for{" "}
-              <span className="text-[#8a7350]">Life’s Defining Days</span>
+              <span className="text-[#967533]">Life’s Defining Days</span>
             </h1>
             <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row sm:flex-wrap">
   <ContactLink />
 
   <a
     href="/dc-events/kennedy-center-honors"
-    className="group inline-flex min-h-[50px] max-w-full items-center justify-center gap-5 border border-[#957e5e]/60 bg-transparent px-6 py-4 text-left text-[11px] font-semibold uppercase leading-5 tracking-[0.1em] text-[#806b43] transition-colors duration-300 hover:border-[#806b43] hover:bg-[#806b43] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#957e5e] motion-reduce:transition-none"
+    className="group inline-flex min-h-[50px] max-w-full items-center justify-center gap-5 border border-[#B79150]/60 bg-transparent px-6 py-4 text-left text-[11px] font-semibold uppercase leading-5 tracking-[0.1em] text-[#967533] transition-colors duration-300 hover:border-[#967533] hover:bg-[#967533] hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B79150] motion-reduce:transition-none"
   >
     <span>Plan Kennedy Honors Transport</span>
     <Arrow />
@@ -270,7 +270,7 @@ export default function EventMobility() {
             <Photo src={images.celebrations} alt="Guests laughing with champagne at an evening outdoor party under string lights" className="h-[330px] lg:h-[410px]" />
           </Reveal>
         </div>
-        <p className="mt-7 text-center text-[11px] uppercase tracking-[0.22em] text-[#8a7350]">
+        <p className="mt-7 text-center text-[11px] uppercase tracking-[0.22em] text-[#967533]">
           Every arrival is part of the occasion.
         </p>
       </section>
@@ -279,7 +279,7 @@ export default function EventMobility() {
         aria-labelledby="events-intro-heading"
         className={`${container} pb-20 pt-6 md:pb-28 md:pt-10`}
       >
-        <div className="grid gap-9 border-t border-[#957e5e]/30 pt-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20 md:pt-16">
+        <div className="grid gap-9 border-t border-[#B79150]/30 pt-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20 md:pt-16">
           <Reveal direction="left">
             <p className={eyebrow}>The day belongs to you</p>
             <h2
@@ -288,7 +288,7 @@ export default function EventMobility() {
             >
               You celebrate.
               <br />
-              <span className="text-[#957e5e]">We stay one step ahead.</span>
+              <span className="text-[#A3823D]">We stay one step ahead.</span>
             </h2>
           </Reveal>
           <Reveal direction="right" delay={0.1}>
@@ -308,7 +308,7 @@ export default function EventMobility() {
 
       <section
         aria-labelledby="events-lead-heading"
-        className="bg-[#ede8de] py-16 md:py-24"
+        className="bg-[#F6F1E7] py-16 md:py-24"
       >
         <div
           className={`${container} grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-20`}
@@ -321,7 +321,7 @@ export default function EventMobility() {
             />
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute -bottom-3 -right-3 h-24 w-24 border-b border-r border-[#957e5e] md:-bottom-5 md:-right-5 md:h-36 md:w-36"
+              className="pointer-events-none absolute -bottom-3 -right-3 h-24 w-24 border-b border-r border-[#B79150] md:-bottom-5 md:-right-5 md:h-36 md:w-36"
             />
           </Reveal>
           <Reveal direction="right">
@@ -335,7 +335,7 @@ export default function EventMobility() {
             <p className={`${body} mt-7`}>{details.lead.text}</p>
             <a
               href="tel:+18884129150"
-              className="mt-7 inline-flex min-h-11 items-center gap-4 border-b border-[#957e5e] text-sm text-[#6f5d3e] hover:text-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#957e5e]"
+              className="mt-7 inline-flex min-h-11 items-center gap-4 border-b border-[#B79150] text-sm text-[#967533] hover:text-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#B79150]"
             >
               Speak with our team <Arrow />
             </a>
@@ -365,7 +365,7 @@ export default function EventMobility() {
               direction={index === 0 ? "left" : "right"}
               delay={index * 0.1}
             >
-              <article className="border-t border-[#957e5e]/50 pt-8">
+              <article className="border-t border-[#B79150]/50 pt-8">
                 <h3
                   className={`${heading} max-w-[470px] text-[clamp(29px,2.8vw,38px)]`}
                 >
@@ -384,7 +384,7 @@ export default function EventMobility() {
             className={`${container} grid items-center gap-8 py-20 lg:min-h-[450px] lg:grid-cols-[0.9fr_1.1fr] lg:gap-20 md:py-24`}
           >
             <Reveal direction="left">
-              <p className="text-xs uppercase tracking-[0.22em] text-[#d5bc89]">
+              <p className="text-xs uppercase tracking-[0.22em] text-[#B79150]">
                 On the day
               </p>
               <h2
@@ -428,7 +428,7 @@ export default function EventMobility() {
 
       <section
         aria-labelledby="events-guests-heading"
-        className="border-y border-[#957e5e]/20 bg-white py-16 md:py-24"
+        className="border-y border-[#B79150]/20 bg-[#F6F1E7] py-16 md:py-24"
       >
         <div
           className={`${container} grid gap-9 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20`}
@@ -444,28 +444,30 @@ export default function EventMobility() {
           </Reveal>
           <Reveal direction="right">
             <p className={body}>{details.guests.text}</p>
-            <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-3 border-t border-[#957e5e]/25 pt-6 text-xs uppercase tracking-[0.13em] text-[#8a7350]">
+            <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-3 border-t border-[#B79150]/25 pt-6 text-xs uppercase tracking-[0.13em] text-[#967533]">
               {["Sedans", "SUVs", "Sprinters", "Coaches"].map((vehicle) => (
                 <span key={vehicle}>{vehicle}</span>
               ))}
             </div>
             <a
               href="/#fleet"
-              className="mt-6 inline-flex min-h-11 items-center gap-4 text-sm text-[#6f5d3e] underline decoration-[#957e5e]/50 underline-offset-8 hover:text-black"
+              className="mt-6 inline-flex min-h-11 items-center gap-4 text-sm text-[#967533] underline decoration-[#B79150]/50 underline-offset-8 hover:text-black"
             >
               Explore our fleet <Arrow />
             </a>
           </Reveal>
         </div>
       </section>
-      <EventInquiry />
+      <div className="[&>section]:bg-[#EDE2CD] [&>section>div>div:last-child]:bg-[#15110D] [&_option]:bg-[#15110D]">
+        <EventInquiry />
+      </div>
       <section
         aria-labelledby="events-closing-heading"
         className="px-0 py-0 md:px-10 md:py-16 lg:px-16"
       >
         <FixedPhoto src={images.closing} alt="Guests celebrating at dusk beside the open door of a black van" className="mx-auto max-w-[1480px]">
           <Reveal className="mx-auto max-w-[1000px] px-6 py-20 text-center md:px-12 md:py-24">
-            <p className="text-xs uppercase tracking-[0.22em] text-[#d5bc89]">
+            <p className="text-xs uppercase tracking-[0.22em] text-[#B79150]">
               Until the last goodnight
             </p>
             <h2

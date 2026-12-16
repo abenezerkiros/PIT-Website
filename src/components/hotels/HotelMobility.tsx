@@ -19,7 +19,7 @@ const heading =
   const body =
   "text-[17px] leading-[1.85] text-[#666159] md:text-lg";
 const eyebrow =
-  "text-[10px] font-medium uppercase leading-6 tracking-[0.22em] text-[#957e5e]";
+  "text-[10px] font-medium uppercase leading-6 tracking-[0.22em] text-[#A3823D]";
 
 function Arrow() {
   return (
@@ -48,7 +48,7 @@ function ContactLink({
   return (
     <a
       href="#contact"
-      className="group relative isolate inline-flex min-h-[50px] max-w-full items-center justify-center gap-5 overflow-hidden border border-[#a59067] bg-[#806b43] px-6 py-4 text-left text-[11px] font-semibold uppercase leading-5 tracking-[0.1em] text-white transition-colors hover:bg-[#a38d65] hover:text-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#d5bc89] motion-reduce:transition-none"
+      className="group relative isolate inline-flex min-h-[50px] max-w-full items-center justify-center gap-5 overflow-hidden border border-[#B79150] bg-[#967533] px-6 py-4 text-left text-[11px] font-semibold uppercase leading-5 tracking-[0.1em] text-white transition-colors hover:bg-[#A3823D] hover:text-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B79150] motion-reduce:transition-none"
     >
       <span
         aria-hidden="true"
@@ -121,7 +121,7 @@ export default function HotelMobility() {
   return (
     <main
       id="top"
-      className="overflow-x-clip bg-[#f8f6f1] text-[#24231f] [font-family:var(--font-body),Arial,sans-serif]"
+      className="overflow-x-clip bg-[#EDE2CD] text-[#24231f] [font-family:var(--font-body),Arial,sans-serif]"
     >
       {/* An editorial masthead, distinct from the executive page's photo hero. */}
       <section aria-labelledby="hotel-heading" className="pt-6 md:pt-8">
@@ -132,7 +132,7 @@ export default function HotelMobility() {
           >
             <a
               href="/"
-              className="hover:text-[#806b43] focus-visible:outline focus-visible:outline-[#957e5e]"
+              className="hover:text-[#967533] focus-visible:outline focus-visible:outline-[#B79150]"
             >
               Home
             </a>
@@ -146,7 +146,7 @@ export default function HotelMobility() {
               className={`${heading} mt-6 text-[clamp(38px,5vw,70px)] [text-wrap:balance]`}
             >
               Gracious Mobility
-              <span className="mt-1 block text-[#8c7552]">
+              <span className="mt-1 block text-[#A3823D]">
                 for Distinguished Hotels
               </span>
             </h1>
@@ -166,7 +166,7 @@ export default function HotelMobility() {
           />
           <div
             aria-hidden="true"
-            className="absolute inset-0 bg-gradient-to-t from-black/65 via-black/5 to-transparent"
+            className="absolute inset-0 bg-gradient-to-t from-[#15110D]/65 via-[#15110D]/5 to-transparent"
           />
           <div
             className={`${container} relative flex h-full items-end pb-7 md:pb-9`}
@@ -189,7 +189,7 @@ export default function HotelMobility() {
             </p>
             <div
               aria-hidden="true"
-              className="mt-6 h-px w-14 bg-[#957e5e]/60"
+              className="mt-6 h-px w-14 bg-[#B79150]/60"
             />
           </Reveal>
           <Reveal direction="right">
@@ -221,7 +221,7 @@ export default function HotelMobility() {
           <Reveal
             image
             direction="left"
-            className="relative aspect-[5/4] bg-[#e6e1d7] md:aspect-[4/5]"
+            className="relative aspect-[5/4] bg-[#F6F1E7] md:aspect-[4/5]"
           >
             <Image
               src={images.welcome}
@@ -252,13 +252,13 @@ export default function HotelMobility() {
       {/* A dark partnership panel, followed by an asymmetric gold-accented pair. */}
       <section
         aria-labelledby="hotel-refinement-heading"
-        className="bg-[#171916] py-16 text-white md:py-20"
+        className="bg-[#15110D] py-16 text-white md:py-20"
       >
         <div
           className={`${container} grid gap-8 md:grid-cols-[0.9fr_1.1fr] md:gap-20`}
         >
           <Reveal direction="left">
-            <p className="text-[10px] uppercase leading-6 tracking-[0.22em] text-[#c2a779]">
+            <p className="text-[10px] uppercase leading-6 tracking-[0.22em] text-[#B79150]">
               A partnership that grows
             </p>
             <h2
@@ -301,11 +301,11 @@ export default function HotelMobility() {
           <Reveal
             direction="right"
             delay={0.1}
-            className="border-t border-[#957e5e]/30 pt-10 md:border-l md:border-t-0 md:pl-14 md:pt-0 lg:pl-20"
+            className="border-t border-[#B79150]/30 pt-10 md:border-l md:border-t-0 md:pl-14 md:pt-0 lg:pl-20"
           >
             <p className={eyebrow}>A gesture, from your house</p>
             <h2
-              className={`${heading} mt-5 text-[clamp(34px,3.6vw,50px)] text-[#8c7552]`}
+              className={`${heading} mt-5 text-[clamp(34px,3.6vw,50px)] text-[#A3823D]`}
             >
               Hours to Gift
             </h2>
@@ -319,7 +319,7 @@ export default function HotelMobility() {
 
       <section
         aria-labelledby="hotel-rhythms-heading"
-        className="bg-white py-16 md:py-24"
+        className="bg-[#F6F1E7] py-16 md:py-24"
       >
         <div className={container}>
           <Reveal className="mx-auto max-w-[850px] text-center">
@@ -342,7 +342,7 @@ export default function HotelMobility() {
           </Reveal>
           <Reveal
             image
-            className="relative mt-10 aspect-[4/3] bg-[#e8e4dd] md:mt-14 md:aspect-[2.6/1]"
+            className="relative mt-10 aspect-[4/3] bg-[#EDE2CD] md:mt-14 md:aspect-[2.6/1]"
           >
             <Image
               src={images.journey}
@@ -352,7 +352,7 @@ export default function HotelMobility() {
               className="object-cover object-center"
             />
           </Reveal>
-          <div className="mt-6 grid grid-cols-1 gap-3 border-b border-[#957e5e]/25 pb-6 text-[10px] uppercase leading-6 tracking-[0.16em] text-[#806b43] sm:grid-cols-3 sm:text-center">
+          <div className="mt-6 grid grid-cols-1 gap-3 border-b border-[#B79150]/25 pb-6 text-[10px] uppercase leading-6 tracking-[0.16em] text-[#967533] sm:grid-cols-3 sm:text-center">
             <span>Airport transfers</span>
             <span>City-to-city journeys</span>
             <span>Corporate &amp; group travel</span>
@@ -383,7 +383,7 @@ export default function HotelMobility() {
           </p>
           <a
             href="tel:+18884129150"
-            className="mt-7 inline-flex min-h-11 items-center gap-4 border-b border-[#957e5e]/40 py-2 text-sm text-[#806b43] transition-colors hover:text-black focus-visible:outline focus-visible:outline-[#957e5e]"
+            className="mt-7 inline-flex min-h-11 items-center gap-4 border-b border-[#B79150]/40 py-2 text-sm text-[#967533] transition-colors hover:text-black focus-visible:outline focus-visible:outline-[#B79150]"
           >
             Speak with our team <Arrow />
           </a>
@@ -393,7 +393,7 @@ export default function HotelMobility() {
       {/* Photo and overlay share the same fixed layer; content alone animates. */}
       <section
         aria-labelledby="hotel-closing-heading"
-        className="relative isolate bg-[#171916] px-6 py-20 text-white [clip-path:inset(0)] md:py-28"
+        className="relative isolate bg-[#15110D] px-6 py-20 text-white [clip-path:inset(0)] md:py-28"
       >
         <div
           aria-hidden="true"
@@ -406,10 +406,10 @@ export default function HotelMobility() {
             sizes="100vw"
             className="object-cover"
           />
-          <div className="absolute inset-0 z-10 bg-black/75" />
+          <div className="absolute inset-0 z-10 bg-[#15110D]/75" />
         </div>
         <Reveal className="mx-auto max-w-[900px] text-center">
-          <p className="text-[10px] uppercase tracking-[0.22em] text-[#d5bc89]">
+          <p className="text-[10px] uppercase tracking-[0.22em] text-[#B79150]">
             Your standard. Every journey.
           </p>
           <h2

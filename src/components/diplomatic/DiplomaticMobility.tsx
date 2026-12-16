@@ -18,7 +18,7 @@ const heading =
   "font-normal tracking-[-0.035em] leading-[1.12] [font-family:var(--font-heading),Georgia,serif]";
 const body = "text-[17px] leading-[1.85] text-[#666159] md:text-lg";
 const eyebrow =
-  "text-[10px] font-medium uppercase leading-6 tracking-[0.22em] text-[#957e5e]";
+  "text-[10px] font-medium uppercase leading-6 tracking-[0.22em] text-[#A3823D]";
 
 function Arrow() {
   return (
@@ -47,7 +47,7 @@ function ContactLink({
   return (
     <a
       href="#contact"
-      className="group relative isolate inline-flex min-h-[50px] max-w-full items-center justify-center gap-5 overflow-hidden border border-[#a59067] bg-[#806b43] px-6 py-4 text-left text-[11px] font-semibold uppercase leading-5 tracking-[0.1em] text-white transition-colors hover:bg-[#a38d65] hover:text-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#d5bc89] motion-reduce:transition-none"
+      className="group relative isolate inline-flex min-h-[50px] max-w-full items-center justify-center gap-5 overflow-hidden border border-[#B79150] bg-[#967533] px-6 py-4 text-left text-[11px] font-semibold uppercase leading-5 tracking-[0.1em] text-white transition-colors hover:bg-[#A3823D] hover:text-black focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B79150] motion-reduce:transition-none"
     >
       <span
         aria-hidden="true"
@@ -119,7 +119,7 @@ function Reveal({
 function FixedPhoto({ children, src }: { children: ReactNode; src: string }) {
   const reduced = useReducedMotion();
   return (
-    <div className="relative isolate bg-[#131512] text-white [clip-path:inset(0)]">
+    <div className="relative isolate bg-[#15110D] text-white [clip-path:inset(0)]">
       <div
         aria-hidden="true"
         className={`pointer-events-none inset-0 -z-10 ${reduced ? "absolute" : "fixed"}`}
@@ -131,8 +131,8 @@ function FixedPhoto({ children, src }: { children: ReactNode; src: string }) {
           sizes="100vw"
           className="object-cover object-center"
         />
-        <div className="absolute inset-0 bg-black/70" />
-        <div className="absolute inset-0 bg-gradient-to-r from-black/10 via-transparent to-black/5" />
+        <div className="absolute inset-0 bg-[#15110D]/70" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#15110D]/10 via-transparent to-[#15110D]/5" />
       </div>
       {children}
     </div>
@@ -143,11 +143,11 @@ export default function DiplomaticMobility() {
   return (
     <main
       id="top"
-      className="overflow-x-clip bg-[#f7f5ef] text-[#252722] [font-family:var(--font-body),Arial,sans-serif]"
+      className="overflow-x-clip bg-[#EDE2CD] text-[#252722] [font-family:var(--font-body),Arial,sans-serif]"
     >
       <section
         aria-labelledby="diplomatic-heading"
-        className="relative isolate overflow-hidden bg-[#131512] text-white"
+        className="relative isolate overflow-hidden bg-[#15110D] text-white"
       >
         <div aria-hidden="true" className="absolute inset-0 -z-10">
           <Image
@@ -158,8 +158,8 @@ export default function DiplomaticMobility() {
             sizes="100vw"
             className="object-cover object-center"
           />
-          <div className="absolute inset-0 bg-black/65" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#131512] via-black/10 to-black/20" />
+          <div className="absolute inset-0 bg-[#15110D]/65" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#15110D] via-[#15110D]/10 to-[#15110D]/20" />
         </div>
         <div
           className={`${container} flex min-h-[620px] flex-col justify-between py-8 md:min-h-[710px] md:py-10`}
@@ -175,12 +175,12 @@ export default function DiplomaticMobility() {
             <span aria-current="page">Diplomatic mobility</span>
           </nav>
           <Reveal className="mx-auto w-full max-w-[1000px] py-16 text-center">
-            <p className="text-xs uppercase tracking-[0.28em] text-[#d5bc89]">
+            <p className="text-xs uppercase tracking-[0.28em] text-[#B79150]">
               Premier · Diplomatic mobility
             </p>
             <div
               aria-hidden="true"
-              className="mx-auto mt-7 h-px w-14 bg-[#b7a071]"
+              className="mx-auto mt-7 h-px w-14 bg-[#B79150]"
             />
             <h1
               id="diplomatic-heading"
@@ -213,7 +213,7 @@ export default function DiplomaticMobility() {
             >
               Your instructions.
               <br />
-              <span className="text-[#957e5e]">Our considered approach.</span>
+              <span className="text-[#A3823D]">Our considered approach.</span>
             </h2>
           </Reveal>
           <Reveal direction="right" delay={0.1}>
@@ -234,7 +234,7 @@ export default function DiplomaticMobility() {
         aria-labelledby="diplomatic-protocol-heading"
         className={`${container} pb-20 md:pb-28`}
       >
-        <div className="grid border border-[#957e5e]/25 bg-white lg:grid-cols-2">
+        <div className="grid border border-[#B79150]/25 bg-[#F6F1E7] lg:grid-cols-2">
           <Reveal
             direction="left"
             className="relative min-h-[300px] overflow-hidden md:min-h-[400px]"
@@ -271,13 +271,13 @@ export default function DiplomaticMobility() {
 
       <section
         aria-labelledby="diplomatic-discretion-heading"
-        className="bg-[#171a16] py-20 text-white md:py-24"
+        className="bg-[#15110D] py-20 text-white md:py-24"
       >
         <div
           className={`${container} grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20`}
         >
           <Reveal direction="left">
-            <p className="text-xs uppercase tracking-[0.22em] text-[#c4ad82]">
+            <p className="text-xs uppercase tracking-[0.22em] text-[#B79150]">
               A matter of trust
             </p>
             <h2
@@ -290,9 +290,9 @@ export default function DiplomaticMobility() {
             </h2>
           </Reveal>
           <Reveal direction="right" delay={0.1}>
-            <div className="border-t border-[#957e5e]/55 pt-8 lg:border-l lg:border-t-0 lg:pl-12 lg:pt-0">
+            <div className="border-t border-[#B79150]/55 pt-8 lg:border-l lg:border-t-0 lg:pl-12 lg:pt-0">
               <p
-                className={`${heading} text-[clamp(25px,2.8vw,38px)] leading-[1.4] text-[#e1d3b8]`}
+                className={`${heading} text-[clamp(25px,2.8vw,38px)] leading-[1.4] text-[#EAE3CB]`}
               >
                 What is said and seen in our vehicles stays there.
               </p>
@@ -327,15 +327,15 @@ export default function DiplomaticMobility() {
             </p>
             <a
               href="/#fleet"
-              className="mt-7 inline-flex min-h-11 items-center gap-5 text-sm text-[#806b43] underline decoration-[#957e5e]/50 underline-offset-8 hover:text-black"
+              className="mt-7 inline-flex min-h-11 items-center gap-5 text-sm text-[#967533] underline decoration-[#B79150]/50 underline-offset-8 hover:text-black"
             >
               Explore the Premier fleet <Arrow />
             </a>
           </Reveal>
           <Reveal direction="right" delay={0.1}>
-            <div className="border border-[#957e5e]/30 p-7 md:p-9">
+            <div className="border border-[#B79150]/30 p-7 md:p-9">
               <p className={eyebrow}>A fleet shaped to the mission</p>
-              <ul className="mt-5 divide-y divide-[#957e5e]/20">
+              <ul className="mt-5 divide-y divide-[#B79150]/20">
                 {["Sedans", "SUVs", "Sprinters", "Coaches"].map((vehicle) => (
                   <li
                     key={vehicle}
@@ -344,12 +344,12 @@ export default function DiplomaticMobility() {
                     <span className={`${heading} text-[27px]`}>{vehicle}</span>
                     <span
                       aria-hidden="true"
-                      className="h-px w-10 bg-[#957e5e]/60"
+                      className="h-px w-10 bg-[#B79150]/60"
                     />
                   </li>
                 ))}
               </ul>
-              <p className="mt-5 border-t border-[#957e5e]/30 pt-5 text-sm leading-6 text-[#70695e]">
+              <p className="mt-5 border-t border-[#B79150]/30 pt-5 text-sm leading-6 text-[#70695e]">
                 Different needs. One considered plan.
               </p>
             </div>
@@ -359,7 +359,7 @@ export default function DiplomaticMobility() {
 
       <section
         aria-labelledby="diplomatic-live-heading"
-        className="bg-[#eae6dc] py-16 md:py-24"
+        className="bg-[#F6F1E7] py-16 md:py-24"
       >
         <div
           className={`${container} grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-20`}
@@ -391,15 +391,15 @@ export default function DiplomaticMobility() {
               vehicle is tracked in real time, so your team sees each movement
               as it unfolds.
             </p>
-            <div className="mt-8 border-t border-[#957e5e]/30 pt-6">
+            <div className="mt-8 border-t border-[#B79150]/30 pt-6">
               <p className="text-sm leading-7 text-[#70695e]">
-                <span className="font-medium text-[#806b43]">
+                <span className="font-medium text-[#967533]">
                   Before departure:
                 </span>{" "}
                 Your chauffeur’s details.
               </p>
               <p className="mt-1 text-sm leading-7 text-[#70695e]">
-                <span className="font-medium text-[#806b43]">
+                <span className="font-medium text-[#967533]">
                   Throughout the journey:
                 </span>{" "}
                 Every vehicle followed live.
@@ -408,12 +408,14 @@ export default function DiplomaticMobility() {
           </Reveal>
         </div>
       </section>
-      <DiplomaticInquiry />
+      <div className="[&>section]:bg-[#EDE2CD] [&>section>div>div:last-child]:bg-[#15110D] [&_option]:bg-[#15110D]">
+        <DiplomaticInquiry />
+      </div>
       <section aria-labelledby="diplomatic-care-heading">
         <FixedPhoto src={images.closing}>
           <div className={`${container} py-20 md:py-28`}>
             <Reveal className="mx-auto max-w-[870px] text-center">
-              <p className="text-xs uppercase tracking-[0.22em] text-[#d5bc89]">
+              <p className="text-xs uppercase tracking-[0.22em] text-[#B79150]">
                 With the dignity the moment requires
               </p>
               <h2
@@ -434,7 +436,7 @@ export default function DiplomaticMobility() {
               </div>
               <a
                 href="tel:+18884129150"
-                className="mt-5 inline-flex min-h-11 items-center text-sm text-[#dfcfb1] underline decoration-[#957e5e]/60 underline-offset-4 hover:text-white"
+                className="mt-5 inline-flex min-h-11 items-center text-sm text-[#EAE3CB] underline decoration-[#B79150]/60 underline-offset-4 hover:text-white"
               >
                 +1-888-412-9150
               </a>

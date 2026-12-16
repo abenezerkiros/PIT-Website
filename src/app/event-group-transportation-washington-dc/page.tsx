@@ -49,45 +49,45 @@ const schema = {
 const shell = "mx-auto w-full max-w-[1440px] px-6 md:px-12 xl:px-[72px]";
 const heading = "text-[clamp(2.2rem,4vw,4rem)] font-normal leading-[1.08] tracking-[-0.035em] [text-wrap:balance]";
 const body = "text-base leading-8 md:text-lg md:leading-8";
-const textLink = "underline decoration-[#957e5e]/50 underline-offset-4 transition-colors hover:text-[#957e5e] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#b7a071]";
-const goldButton = "inline-flex min-h-12 items-center justify-center gap-5 border border-[#b7a071] bg-[#b7a071] px-6 py-3 text-center text-sm font-medium text-black transition-colors hover:bg-[#d5bc89] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#b7a071]";
+const textLink = "underline decoration-[#B79150]/50 underline-offset-4 transition-colors hover:text-[#A3823D] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B79150]";
+const goldButton = "inline-flex min-h-12 items-center justify-center gap-5 border border-[#B79150] bg-[#B79150] px-6 py-3 text-center text-sm font-medium text-black transition-colors hover:bg-[#A3823D] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#B79150]";
 function Arrow() { return <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5"><path d="M4 12h16m-6-6 6 6-6 6" /></svg>; }
 function Eyebrow({ children }: { children: ReactNode }) {
-  return <p className="mb-5 text-xs font-medium uppercase tracking-[0.2em] text-[#957e5e]">{children}</p>;
+  return <p className="mb-5 text-xs font-medium uppercase tracking-[0.2em] text-[#A3823D]">{children}</p>;
 }
 function InquiryButton({ children }: { children: ReactNode }) {
   return <a href="#contact" className={goldButton}>{children}<Arrow /></a>;
 }
 function ReserveLink() {
-  return <p className="mt-6 text-sm leading-7 text-white/65">Only need one car? Book it online. <a href={bookingUrl} target="_blank" rel="noopener noreferrer" className="ml-1 inline-block text-[#d5bc89] underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#b7a071]">Reserve a car <span aria-hidden="true">↗</span></a></p>;
+  return <p className="mt-6 text-sm leading-7 text-white/65">Only need one car? Book it online. <a href={bookingUrl} target="_blank" rel="noopener noreferrer" className="ml-1 inline-block text-[#B79150] underline underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#B79150]">Reserve a car <span aria-hidden="true">↗</span></a></p>;
 }
 
 export default function EventGroupTransportationPage() {
   return (
     <>
       <Navbar />
-      <main id="top" className="bg-[#f5f2eb] text-[#191b19]">
+      <main id="top" className="bg-[#EDE2CD] text-[#191b19]">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />
 
         {/* An editorial hero: the message leads; photography has its own generous space. */}
-        <section aria-labelledby="event-group-heading" className="relative isolate overflow-hidden bg-[#101311] text-white">
+        <section aria-labelledby="event-group-heading" className="relative isolate overflow-hidden bg-[#15110D] text-white">
           <div className="absolute inset-0 -z-10 lg:left-[43%]">
             <Image src={images.hero} alt="professional male bus driver standing in front of a bus.jpg" fill priority sizes="(min-width: 1024px) 57vw, 100vw" className="object-cover object-center" />
-            <div className="absolute inset-0 bg-black/65 lg:bg-black/25" />
-            <div className="absolute inset-0 hidden bg-gradient-to-r from-[#101311] via-[#101311]/20 to-transparent lg:block" />
+            <div className="absolute inset-0 bg-[#15110D]/65 lg:bg-[#15110D]/25" />
+            <div className="absolute inset-0 hidden bg-gradient-to-r from-[#15110D] via-[#15110D]/20 to-transparent lg:block" />
           </div>
           <div className={`${shell} relative pb-14 pt-8 md:pb-20`}>
             <nav aria-label="Breadcrumb" className="mb-14 flex flex-wrap gap-2 text-xs leading-6 text-white/65 md:mb-20">
               <a href="/" className="hover:text-white">Home</a><span aria-hidden="true">/</span><span aria-current="page">Event &amp; Group Transportation</span>
             </nav>
             <div className="max-w-[730px] lg:max-w-[650px]">
-              <p className="mb-6 text-xs uppercase tracking-[0.24em] text-[#d5bc89]">Washington, DC · Maryland · Northern Virginia</p>
+              <p className="mb-6 text-xs uppercase tracking-[0.24em] text-[#B79150]">Washington, DC · Maryland · Northern Virginia</p>
               <h1 id="event-group-heading" className="text-[clamp(2.6rem,5.5vw,5.1rem)] font-normal leading-[1.02] tracking-[-0.04em] [text-wrap:balance]">Event and Group Transportation in Washington, DC</h1>
-              <p className="mt-7 max-w-[560px] text-xl leading-8 text-[#e0d3b9] md:text-2xl md:leading-9">Chauffeured cars for one speaker or the whole room, planned around the budget you&apos;ve set.</p>
+              <p className="mt-7 max-w-[560px] text-xl leading-8 text-[#EAE3CB] md:text-2xl md:leading-9">Chauffeured cars for one speaker or the whole room, planned around the budget you&apos;ve set.</p>
               <p className={`mt-5 max-w-[530px] text-white/75 ${body}`}>At Premier International Transportation, a Washington chauffeur company, we arrange the cars for conferences, galas, offsites and delegations.</p>
               <div className="mt-9 flex flex-wrap items-center gap-4">
                 <InquiryButton>Tell us about your event</InquiryButton>
-                <a href="tel:+18884129150" className="inline-flex min-h-12 items-center px-2 text-sm text-white underline decoration-white/40 underline-offset-4 hover:text-[#d5bc89]">Call +1-888-412-9150</a>
+                <a href="tel:+18884129150" className="inline-flex min-h-12 items-center px-2 text-sm text-white underline decoration-white/40 underline-offset-4 hover:text-[#B79150]">Call +1-888-412-9150</a>
               </div>
               <ReserveLink />
             </div>
@@ -105,21 +105,21 @@ export default function EventGroupTransportationPage() {
           </div>
         </section>
 
-        <section className="border-y border-[#d9d2c4] bg-[#ebe5d9] py-16 md:py-24">
+        <section className="border-y border-[#CEC4AF] bg-[#F6F1E7] py-16 md:py-24">
           <div className={shell}>
             <Eyebrow>From the first conversation</Eyebrow>
             <h2 className={`${heading} max-w-[780px]`}>How we plan corporate event transportation</h2>
             <div className="mt-12 grid gap-10 lg:grid-cols-3 lg:gap-10">
-              <article className="border-t border-[#957e5e]/40 pt-7">
+              <article className="border-t border-[#B79150]/40 pt-7">
                 <h3 className="text-3xl leading-tight">Planned around your budget</h3>
                 <p className={`mt-5 text-black/70 ${body}`}>Give us the figure you have in mind and we&apos;ll do the math. One all-inclusive quote shows the whole plan before you approve anything, with one invoice and nothing added later.</p>
               </article>
-              <article className="border-t border-[#957e5e]/40 pt-7">
+              <article className="border-t border-[#B79150]/40 pt-7">
                 <h3 className="text-3xl leading-tight">Sized to the real day</h3>
                 <p className={`mt-5 text-black/70 ${body}`}>Registrations are rarely the final count. One conference we worked with booked buses for around 200 people, far fewer rode, and nothing was left for the SUVs its executives needed.</p>
                 <p className={`mt-4 text-black/70 ${body}`}>So we also check hotels, the schedule and arrival flights, and size the plan to the day you&apos;ll really have.</p>
               </article>
-              <article className="border-t border-[#957e5e]/40 pt-7">
+              <article className="border-t border-[#B79150]/40 pt-7">
                 <h3 className="text-3xl leading-tight">One person who knows your event</h3>
                 <p className={`mt-5 text-black/70 ${body}`}>A single Client Experience Lead stays with your event from the first call to the last drop-off, and a coordinator is on site on the day itself. When the schedule shifts, and in DC it usually does, the cars shift too.</p>
               </article>
@@ -127,17 +127,17 @@ export default function EventGroupTransportationPage() {
           </div>
         </section>
 
-        <section className="bg-[#111512] py-16 text-white md:py-24">
+        <section className="bg-[#15110D] py-16 text-white md:py-24">
           <div className={shell}>
             <div className="flex flex-col gap-7 lg:flex-row lg:items-end lg:justify-between">
               <div className="max-w-[780px]"><Eyebrow>A vehicle for every movement</Eyebrow><h2 className={heading}>Group transportation vehicles, from sedans to coaches</h2></div>
-              <a href="/#fleet" className="inline-flex min-h-12 w-fit shrink-0 items-center gap-6 border-b border-[#b7a071] py-3 text-sm text-[#d5bc89] hover:text-white">See our vehicles<Arrow /></a>
+              <a href="/#fleet" className="inline-flex min-h-12 w-fit shrink-0 items-center gap-6 border-b border-[#B79150] py-3 text-sm text-[#B79150] hover:text-white">See our vehicles<Arrow /></a>
             </div>
             <div className="relative mt-10 aspect-[3/2] overflow-hidden md:aspect-[2.2/1]">
               <Image src={images.fleet} alt="A line of black vehicles, including Mercedes Sprinters, Cadillac Escalades, a Mercedes S-Class and a coach" fill sizes="(min-width: 1440px) 1296px, 100vw" className="object-cover" />
             </div>
             <div className="mt-10 grid gap-8 md:grid-cols-3 md:gap-10">
-              <article><h3 className="text-3xl"><a href="/executives" className="decoration-[#b7a071]/50 underline-offset-4 hover:underline">Executive sedans and SUVs</a></h3><p className={`mt-4 text-white/70 ${body}`}>For principals, speakers, board members and VIP guests, by the trip or by the hour, from a Mercedes-Benz S-Class to a Cadillac Escalade.</p></article>
+              <article><h3 className="text-3xl"><a href="/executives" className="decoration-[#B79150]/50 underline-offset-4 hover:underline">Executive sedans and SUVs</a></h3><p className={`mt-4 text-white/70 ${body}`}>For principals, speakers, board members and VIP guests, by the trip or by the hour, from a Mercedes-Benz S-Class to a Cadillac Escalade.</p></article>
               <article><h3 className="text-3xl">Sprinters and Mini Buses</h3><p className={`mt-4 text-white/70 ${body}`}>For teams and small groups going between hotels, sessions and dinners.</p></article>
               <article><h3 className="text-3xl">Coaches</h3><p className={`mt-4 text-white/70 ${body}`}>For large group transportation, when the whole group needs to be in one place at one time.</p></article>
             </div>
@@ -146,7 +146,7 @@ export default function EventGroupTransportationPage() {
 
         <section className={`${shell} grid gap-10 py-16 md:py-24 lg:grid-cols-2 lg:gap-20`}>
           <div><Eyebrow>For the person behind the plan</Eyebrow><h2 className={heading}>Group transportation in Washington, DC, for the people who book it</h2><p className={`mt-7 text-black/70 ${body}`}>The person booking the cars is rarely the one riding in them, so we plan with the booker in mind.</p></div>
-          <ul className={`divide-y divide-[#d9d2c4] border-y border-[#d9d2c4] ${body}`}>
+          <ul className={`divide-y divide-[#CEC4AF] border-y border-[#CEC4AF] ${body}`}>
             <li className="py-5"><strong className="font-medium">Event planners</strong> who want every movement handled within the client&apos;s budget.</li>
             <li className="py-5"><strong className="font-medium">Executive assistants</strong> booking the executive&apos;s car, the team&apos;s Sprinter and the dinner pickup in one call.</li>
             <li className="py-5"><strong className="font-medium">Associations</strong> planning annual meetings, Hill days and member receptions.</li>
@@ -156,13 +156,13 @@ export default function EventGroupTransportationPage() {
         </section>
 
         {/* Fixed desktop background; no extra scroll controller. Overlay covers the section itself. */}
-        <section className="relative isolate overflow-hidden bg-[#151b17] text-white" style={{ clipPath: "inset(0)" }}>
+        <section className="relative isolate overflow-hidden bg-[#15110D] text-white" style={{ clipPath: "inset(0)" }}>
           <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-20 lg:fixed">
             <Image src={images.washington} alt="The US Capitol in Washington DC, seen from the west front" fill sizes="100vw" className="object-cover object-center" />
           </div>
-          <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 bg-black/75" />
+          <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-10 bg-[#15110D]/75" />
           <div className={`${shell} grid gap-8 py-20 md:py-28 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24`}>
-            <div><p className="mb-5 text-xs uppercase tracking-[0.2em] text-[#d5bc89]">Our home. Your advantage.</p><h2 className={heading}>We know how DC moves</h2></div>
+            <div><p className="mb-5 text-xs uppercase tracking-[0.2em] text-[#B79150]">Our home. Your advantage.</p><h2 className={heading}>We know how DC moves</h2></div>
             <div className={`space-y-5 text-white/85 ${body}`}>
               <p>Washington has motorcades, security zones around the White House and the Capitol, state visits, and nights like the Tree Lighting on the Ellipse.</p>
               <p>Street closures are often announced only days ahead. We watch for them, route around what&apos;s announced, and move the meeting points if something changes.</p>
@@ -173,28 +173,28 @@ export default function EventGroupTransportationPage() {
         </section>
 
         <section className={`${shell} grid gap-8 py-16 md:py-24 lg:grid-cols-2 lg:gap-20`}>
-          <div><Eyebrow>The impression matters</Eyebrow><h2 className={heading}><a href="/corporate" className="decoration-[#957e5e]/40 underline-offset-8 hover:underline">Corporate event transportation, start to finish</a></h2></div>
+          <div><Eyebrow>The impression matters</Eyebrow><h2 className={heading}><a href="/corporate" className="decoration-[#B79150]/40 underline-offset-8 hover:underline">Corporate event transportation, start to finish</a></h2></div>
           <div className={body}><p className="text-black/70">At a corporate event, the cars are part of the impression. Every plan has spare time built in, so executives arrive composed at a two-day offsite in Arlington, a client dinner at the Wharf or a full conference week.</p><p className="mt-6">Planning a wedding or a private celebration instead? See <a href="/events" className={textLink}>Events &amp; Celebrations</a>.</p></div>
         </section>
 
-        <section className="border-t border-[#d9d2c4] py-16 md:py-24">
+        <section className="border-t border-[#CEC4AF] py-16 md:py-24">
           <div className={`${shell} grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20`}>
             <div><Eyebrow>Before we begin</Eyebrow><h2 className={heading}>What planners ask us about event and group transportation</h2></div>
-            <div className="divide-y divide-[#d9d2c4] border-y border-[#d9d2c4]">
-              {faqs.map(({ question, answer }) => <details key={question} className="group py-5"><summary className="flex cursor-pointer list-none items-start justify-between gap-6 text-lg font-medium leading-7 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#957e5e] [&::-webkit-details-marker]:hidden">{question}<span aria-hidden="true" className="shrink-0 text-2xl font-light text-[#957e5e] group-open:rotate-45">+</span></summary><p className={`mt-4 pr-6 text-black/70 ${body}`}>{answer}</p></details>)}
+            <div className="divide-y divide-[#CEC4AF] border-y border-[#CEC4AF]">
+              {faqs.map(({ question, answer }) => <details key={question} className="group py-5"><summary className="flex cursor-pointer list-none items-start justify-between gap-6 text-lg font-medium leading-7 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#B79150] [&::-webkit-details-marker]:hidden">{question}<span aria-hidden="true" className="shrink-0 text-2xl font-light text-[#A3823D] group-open:rotate-45">+</span></summary><p className={`mt-4 pr-6 text-black/70 ${body}`}>{answer}</p></details>)}
             </div>
           </div>
         </section>
 
-        <section className="bg-[#111512] py-14 text-white md:py-20">
+        <section className="bg-[#15110D] py-14 text-white md:py-20">
           <div className={`${shell} flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between`}>
             <div className="max-w-[650px]"><h2 className={heading}>Tell us about your event</h2><p className={`mt-5 text-white/75 ${body}`}>Send your dates, venues, hotels and a rough headcount, and someone from our team will reply with a few questions and a first plan.</p></div>
-            <div className="lg:max-w-[360px]"><InquiryButton>Start your event inquiry</InquiryButton><a href="tel:+18884129150" className="mt-4 block w-fit py-2 text-sm text-[#d5bc89] underline underline-offset-4">Call +1-888-412-9150</a><ReserveLink /></div>
+            <div className="lg:max-w-[360px]"><InquiryButton>Start your event inquiry</InquiryButton><a href="tel:+18884129150" className="mt-4 block w-fit py-2 text-sm text-[#B79150] underline underline-offset-4">Call +1-888-412-9150</a><ReserveLink /></div>
           </div>
         </section>
 
         {/* Reuses the existing Firebase + Resend form and its date selectors. */}
-        <div className="[&>section]:scroll-mt-28">
+        <div className="[&>section]:scroll-mt-28 [&>section]:bg-[#F6F1E7] [&>section>div>div:last-child]:bg-[#15110D] [&_option]:bg-[#15110D]">
           <EventInquiry id="event-inquiry" />
         </div>
         <p className={`${shell} pb-10 text-sm leading-6 text-black/55`}>Premier International Transportation is an independent chauffeur company based in Washington, DC.</p>
