@@ -255,6 +255,43 @@ function ReserveButton({
     </a>
   );
 }
+
+// Set to false to restore the original logo after the holidays.
+const showSantaHat = true;
+
+function SantaHat() {
+  return (
+    <svg
+      aria-hidden="true"
+      focusable="false"
+      viewBox="0 0 64 52"
+      className="pointer-events-none absolute z-10"
+      style={{
+        width: "21.5%",
+        height: "auto",
+        left: "-3.4%",
+        top: "50%",
+        transform: "translateY(-108%)",
+        filter: "drop-shadow(0 1px 1px rgba(0,0,0,0.35))",
+      }}
+    >
+      <path
+        fill="#C32925"
+        d="M8 30C9 15 15 4 30 3C40 2 53 12 59 27L23 46C17 37 19 28 21 20C16 21 13 26 8 30Z"
+      />
+      <path fill="#901B1A" d="M9 29Q15 14 27 14Q19 24 27 34L45 26L23 45Q16 32 21 20Q14 23 9 29Z" />
+      <path fill="#EA5844" d="M29 6Q42 4 51 21Q39 10 29 6Z" />
+      <path
+        fill="#FFF9ED"
+        d="M18 40Q31 27 56 22C62 20 66 31 60 33Q39 38 25 50C20 54 13 44 18 40Z"
+      />
+      <path fill="#E6D7BE" d="M18 47Q21 49 25 46Q40 34 58 31Q61 30 62 28Q63 32 60 33Q39 38 25 50Q21 53 18 47Z" />
+      <circle cx="9" cy="30" r="8" fill="#FFF9ED" />
+      <path fill="#E6D7BE" d="M2 33Q11 38 16 28A7.5 7.5 0 0 1 2 33Z" />
+    </svg>
+  );
+}
+
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isServicesOpen, setIsServicesOpen] = useState(false);
@@ -337,6 +374,7 @@ export default function Navbar() {
             className="object-contain object-left"
             priority
           />
+          {showSantaHat && <SantaHat />}
         </a>
         {/* Desktop links */}
         <div className="hidden items-center gap-3 xl:flex 2xl:gap-5">
